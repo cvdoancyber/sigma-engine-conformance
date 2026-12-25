@@ -1,0 +1,13 @@
+case: mod.cidr-v4-in
+spec: M cidr
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /56b4eb61-b015-513c-bbec-591863bb6b3e.yml: unsupported modifiers
+    - cidr'

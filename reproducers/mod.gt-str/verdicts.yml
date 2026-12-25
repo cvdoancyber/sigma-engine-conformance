@@ -1,0 +1,14 @@
+case: mod.gt-str
+spec: 'M numeric modifiers vs R General (values are strings): a numeric string'
+expected: null
+verdicts:
+  pysigma: error
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  pysigma: 'match error: TypeError'
+  chainsaw: '[!] /c88e8d42-38f7-5050-8ab8-6a22ca8a9d75.yml: unsupported modifiers
+    - gt'

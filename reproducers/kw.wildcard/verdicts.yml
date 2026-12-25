@@ -1,0 +1,13 @@
+case: kw.wildcard
+spec: R Keywords + R String Wildcard
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /67ca85c7-6065-5629-be68-c15c9d03d303.yml: keyless identifiers cannot
+    be converted'

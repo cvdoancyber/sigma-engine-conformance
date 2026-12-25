@@ -1,0 +1,14 @@
+title: Conformance kw.wildcard
+id: 67ca85c7-6065-5629-be68-c15c9d03d303
+status: test
+description: kw.wildcard
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - abc*xyz
+  condition: keywords
+level: high

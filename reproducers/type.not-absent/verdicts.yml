@@ -1,0 +1,11 @@
+case: type.not-absent
+spec: 'R Condition: not of a non-matching selection'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

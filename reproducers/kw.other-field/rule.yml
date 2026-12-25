@@ -1,0 +1,14 @@
+title: Conformance kw.other-field
+id: 7f4f1e58-5203-53e9-a32f-c055194932c5
+status: test
+description: kw.other-field
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - event::clear
+  condition: keywords
+level: high

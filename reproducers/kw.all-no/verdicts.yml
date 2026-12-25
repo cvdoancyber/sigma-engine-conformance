@@ -1,0 +1,13 @@
+case: kw.all-no
+spec: R Keywords with |all (AND)
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: no-match
+errors:
+  chainsaw: '[!] /f026a0b7-47b9-595a-8d7e-175e4f8d4d13.yml: keyless identifiers cannot
+    be converted'

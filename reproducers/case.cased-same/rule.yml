@@ -1,0 +1,14 @@
+title: Conformance case.cased-same
+id: 1b6a590b-9b29-512b-a586-8db26d6441ff
+status: test
+description: case.cased-same
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|cased: Mimikatz
+  condition: selection
+level: high

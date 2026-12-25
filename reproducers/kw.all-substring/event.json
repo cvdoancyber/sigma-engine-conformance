@@ -1,0 +1,3 @@
+{
+ "CommandLine": "Set-OabVirtualDirectory -ExternalUrl https://x"
+}

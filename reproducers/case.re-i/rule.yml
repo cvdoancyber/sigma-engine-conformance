@@ -1,0 +1,14 @@
+title: Conformance case.re-i
+id: fdf84cc1-4eca-59b6-9f4d-2556630aaef0
+status: test
+description: case.re-i
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|re|i: Mimikatz
+  condition: selection
+level: high

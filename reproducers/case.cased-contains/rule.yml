@@ -1,0 +1,14 @@
+title: Conformance case.cased-contains
+id: f9b94549-d48f-56d3-90e8-4b22290dc975
+status: test
+description: case.cased-contains
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|contains|cased: Mimi
+  condition: selection
+level: high

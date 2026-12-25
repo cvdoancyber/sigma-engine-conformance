@@ -1,0 +1,13 @@
+case: mod.cidr-v6
+spec: 'M cidr: IPv6'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /f08444e9-9cce-5e8c-bfa7-24930c09fdfc.yml: unsupported modifiers
+    - cidr'

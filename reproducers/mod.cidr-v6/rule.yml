@@ -1,0 +1,14 @@
+title: Conformance mod.cidr-v6
+id: f08444e9-9cce-5e8c-bfa7-24930c09fdfc
+status: test
+description: mod.cidr-v6
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationIp|cidr: fe80::/10
+  condition: selection
+level: high

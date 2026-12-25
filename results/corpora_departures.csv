@@ -1,0 +1,531 @@
+engine,rule_id,rule_path,reference,engine_alerts,missed,extra,layer,why
+chainsaw/harness,06d71506-7beb-4f22-8888-e2e5e2ca7fd8,rules/windows/builtin/win_alert_mimikatz_keywords.yml,33,0,33,0,L0,[!] /06d71506-7beb-4f22-8888-e2e5e2ca7fd8.yml: keyless identifiers cannot be converted
+chainsaw/harness,08249dc0-a28d-4555-8ba5-9255a198e08c,rules/windows/network_connection/net_connection_win_wscript_cscript_local_connection.yml,1,0,1,0,L0,[!] /08249dc0-a28d-4555-8ba5-9255a198e08c.yml: unsupported modifiers - cidr
+chainsaw/harness,0dba975d-a193-4ed1-a067-424df57570d1,rules/windows/network_connection/net_connection_win_certutil_initiated_connection.yml,2,0,2,0,L3,
+chainsaw/harness,1139d2e2-84b1-4226-b445-354492eba8ba,rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml,3,0,3,0,L3,
+chainsaw/harness,1e59c230-6670-45bf-83b0-98903780607e,rules/windows/process_creation/proc_creation_win_lolbin_gpscript.yml,10,4,6,0,L3,
+chainsaw/harness,1f21ec3f-810d-4b0e-8045-322202e22b4b,rules-threat-hunting/windows/network_connection/net_connection_win_powershell_network_connection.yml,13,0,13,0,L0,[!] /1f21ec3f-810d-4b0e-8045-322202e22b4b.yml: unsupported modifiers - cidr
+chainsaw/harness,4e64668a-4da1-49f5-a8df-9e2d5b866718,rules-emerging-threats/2021/Exploits/CVE-2021-1675/win_exploit_cve_2021_1675_printspooler.yml,3,0,3,0,L0,[!] /4e64668a-4da1-49f5-a8df-9e2d5b866718.yml: keyless identifiers cannot be converted
+chainsaw/harness,4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6,rules/windows/builtin/msexchange/win_exchange_transportagent.yml,2,0,2,0,L0,[!] /4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6.yml: keyless identifiers cannot be converted
+chainsaw/harness,5ef9853e-4d0e-4a70-846f-a9ca37d876da,rules/windows/process_access/proc_access_win_lsass_memdump.yml,18,0,18,0,L3,
+chainsaw/harness,85ff530b-261d-48c6-a441-facaa2e81e48,rules/windows/process_creation/proc_creation_win_sc_create_service.yml,4,3,1,0,L3,
+chainsaw/harness,87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180,rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level.yml,2,1,1,0,L3,
+chainsaw/harness,92626ddd-662c-49e3-ac59-f6535f12d189,rules/windows/process_creation/proc_creation_win_schtasks_creation.yml,8,6,2,0,L3,
+chainsaw/harness,a7c3d773-caef-227e-a7e7-c2f13c622329,rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml,14,2,12,0,L3,
+chainsaw/harness,b9d9cc83-380b-4ba3-8d8f-60c0e7e2930c,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd_patterns.yml,3,1,2,0,L3,
+chainsaw/harness,bafd07c6-3ea5-454a-b4be-058fbb073de7,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_parent_execute_itself.yml,81,0,81,0,L0,[!] /bafd07c6-3ea5-454a-b4be-058fbb073de7.yml: unsupported modifiers - fieldref
+chainsaw/harness,c3a99af4-35a9-4668-879e-c09aeb4f2bdf,rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml,18,6,12,0,L3,
+chainsaw/harness,c7e91a02-d771-4a6d-a700-42587e0b1095,rules/windows/network_connection/net_connection_win_regsvr32_network_activity.yml,4,0,4,0,L3,
+chainsaw/harness,cc36992a-4671-4f21-a91d-6c2b72a2edf5,rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml,14,0,14,0,L3,
+chainsaw/harness,cdc8da7d-c303-42f8-b08c-b4ab47230263,rules/windows/network_connection/net_connection_win_rundll32_net_connections.yml,1,0,1,0,L0,[!] /cdc8da7d-c303-42f8-b08c-b4ab47230263.yml: unsupported modifiers - cidr
+chainsaw/harness,d21374ff-f574-44a7-9998-4a8c8bf33d7d,rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml,15,18,0,3,L3,
+chainsaw/harness,dcaa3f04-70c3-427a-80b4-b870d73c94c4,rules/windows/process_creation/proc_creation_win_csc_susp_dynamic_compilation.yml,27,0,27,0,L3,
+chainsaw/harness,e4b6d2a7-d8a4-4f19-acbd-943c16d90647,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_susp_child_processes.yml,5,4,1,0,L3,
+chainsaw/harness,ed74fe75-7594-4b4b-ae38-e38e3fd2eb23,rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml,4,0,4,0,L3,
+chainsaw/harness,eeb2e3dc-c1f4-40dd-9bd5-149ee465ad50,rules-threat-hunting/windows/create_remote_thread/create_remote_thread_win_powershell_generic.yml,93,0,93,0,L3,
+chainsaw/harness,f4bbd493-b796-416e-bbf2-121235348529,rules/windows/process_creation/proc_creation_win_powershell_non_interactive_execution.yml,326,25,301,0,L3,
+chainsaw/native,06d71506-7beb-4f22-8888-e2e5e2ca7fd8,rules/windows/builtin/win_alert_mimikatz_keywords.yml,33,0,33,0,L0,keyless identifiers cannot be converted
+chainsaw/native,08200f85-2678-463e-9c32-88dce2f073d1,rules/windows/builtin/application/mssqlserver/win_mssql_add_sysadmin_account.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,08249dc0-a28d-4555-8ba5-9255a198e08c,rules/windows/network_connection/net_connection_win_wscript_cscript_local_connection.yml,1,0,1,0,L0,unsupported modifiers - cidr
+chainsaw/native,09576804-7a05-458e-a817-eb718ca91f54,rules/windows/process_creation/proc_creation_win_powershell_iex_patterns.yml,12,0,12,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,0a13e132-651d-11eb-ae93-0242ac130002,rules/windows/process_creation/proc_creation_win_auditpol_susp_execution.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,0c2f8629-7129-4a8a-9897-7e0768f13ff2,rules-threat-hunting/windows/process_creation/proc_creation_win_diskshadow_script_mode.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,0f06a3a5-6a09-413f-8743-e6cf35561297,rules/windows/wmi_event/sysmon_wmi_event_subscription.yml,17,0,17,0,L0,excluded by the mapping file
+chainsaw/native,10c14723-61c7-4c75-92ca-9af245723ad2,rules/windows/process_creation/proc_creation_win_hktl_impacket_lateral_movement.yml,12,9,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1139d2e2-84b1-4226-b445-354492eba8ba,rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml,3,0,3,0,L3,harness run of the same engine differs too
+chainsaw/native,1228c958-e64e-4e71-92ad-7d429f4138ba,rules/windows/process_creation/proc_creation_win_susp_script_exec_from_env_folder.yml,7,6,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1321dc4e-a1fe-481d-a016-52c45f0c8b4f,rules/windows/builtin/windefend/win_defender_config_change_exclusion_added.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,17a1be64-8d88-40bf-b5ff-a4f7a50ebcc8,rules/windows/process_creation/proc_creation_win_susp_service_creation.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,183e7ea8-ac4b-4c23-9aec-b3dac4e401ac,rules-threat-hunting/windows/process_creation/proc_creation_win_net_execution.yml,31,6,25,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,19b08b1c-861d-4e75-a1ef-ea0c1baf202b,rules/windows/process_creation/proc_creation_win_certutil_download.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1c67a717-32ba-409b-a45d-0fb704a73a81,rules/windows/process_creation/proc_creation_win_net_use_network_connections_discovery.yml,4,1,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1e33157c-53b1-41ad-bbcc-780b80b58288,rules-threat-hunting/windows/process_creation/proc_creation_win_wscript_cscript_script_exec.yml,62,7,55,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1e59c230-6670-45bf-83b0-98903780607e,rules/windows/process_creation/proc_creation_win_lolbin_gpscript.yml,10,4,6,0,L3,harness run of the same engine differs too
+chainsaw/native,1eeed653-dbc8-4187-ad0c-eeebb20e6599,rules/windows/process_creation/proc_creation_win_setspn_spn_enumeration.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,1f21ec3f-810d-4b0e-8045-322202e22b4b,rules-threat-hunting/windows/network_connection/net_connection_win_powershell_network_connection.yml,13,0,13,0,L0,unsupported modifiers - cidr
+chainsaw/native,2a072a96-a086-49fa-bcb5-15cc5a619093,rules/windows/process_creation/proc_creation_win_net_start_service.yml,4,2,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,2afafd61-6aae-4df4-baed-139fa1f4c345,rules/windows/process_creation/proc_creation_win_ntdsutil_usage.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,2fdefcb3-dbda-401e-ae23-f0db027628bc,rules/windows/process_creation/proc_creation_win_cmd_sticky_key_like_backdoor_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,322ed9ec-fcab-4f67-9a34-e7c6aef43614,rules/windows/process_creation/proc_creation_win_netsh_port_forwarding.yml,5,3,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,350dfb37-3706-4cdc-9e2e-5e24bc3a46df,rules/windows/builtin/application/mssqlserver/win_mssql_disable_audit_settings.yml,6,0,6,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,36210e0d-5b19-485d-a087-c096088885f0,rules/windows/process_creation/proc_creation_win_powershell_susp_parameter_variation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,379fa130-190e-4c3f-b7bc-6c8e834485f3,rules/windows/process_creation/proc_creation_win_cmd_del_execution.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55,rules/windows/registry/registry_delete/registry_delete_runmru.yml,1,25,0,24,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,3abd6094-7027-475f-9630-8ab9be7b9725,rules/windows/process_creation/proc_creation_win_net_use_mount_admin_share.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,3b6ab547-8ec2-4991-b9d2-2b06702a48d7,rules/windows/process_creation/proc_creation_win_powershell_download_patterns.yml,21,1,20,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,3ce8e9a4-bc61-4c9b-8e69-d7e2492a8781,rules/windows/builtin/openssh/win_sshd_openssh_server_listening_on_socket.yml,6,0,6,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,42a5f1e7-9603-4f6d-97ae-3f37d130d794,rules/windows/process_creation/proc_creation_win_certutil_download_file_sharing_domains.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,4b991083-3d0e-44ce-8fc4-b254025d8d4b,rules/windows/process_creation/proc_creation_win_cmd_unusual_parent.yml,11,10,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,4e64668a-4da1-49f5-a8df-9e2d5b866718,rules-emerging-threats/2021/Exploits/CVE-2021-1675/win_exploit_cve_2021_1675_printspooler.yml,3,0,3,0,L0,keyless identifiers cannot be converted
+chainsaw/native,4f4eaa9f-5ad4-410c-a4be-bc6132b0175a,rules-threat-hunting/windows/process_creation/proc_creation_win_cmd_redirect.yml,98,18,80,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6,rules/windows/builtin/msexchange/win_exchange_transportagent.yml,2,0,2,0,L0,keyless identifiers cannot be converted
+chainsaw/native,502b42de-4306-40b4-9596-6f590c81f073,rules/windows/process_creation/proc_creation_win_susp_local_system_owner_account_discovery.yml,33,25,8,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,52d097e2-063e-4c9c-8fbb-855c8948d135,rules/windows/process_creation/proc_creation_win_wuauclt_no_cli_flags_execution.yml,20,0,20,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5589ab4f-a767-433c-961d-c91f3f704db1,rules/windows/process_creation/proc_creation_win_hktl_relay_attacks_tools.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5594e67a-7f92-4a04-b65d-1a42fd824a60,rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,56321594-9087-49d9-bf10-524fe8479452,rules/windows/process_creation/proc_creation_win_netsh_helper_dll_persistence.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,57c4bf16-227f-4394-8ec7-1b745ee061c3,rules/windows/process_creation/proc_creation_win_netsh_fw_disable.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,rules/windows/process_creation/proc_creation_win_cmd_launched_with_hidden_start_flag.yml,12,3,9,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5b768e71-86f2-4879-b448-81061cbae951,rules/windows/process_creation/proc_creation_win_net_user_default_accounts_manipulation.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5b80a791-ad9b-4b75-bcc1-ad4e1e89c200,rules/windows/process_creation/proc_creation_win_bitsadmin_download_susp_extensions.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,5ef9853e-4d0e-4a70-846f-a9ca37d876da,rules/windows/process_access/proc_access_win_lsass_memdump.yml,18,0,18,0,L3,harness run of the same engine differs too
+chainsaw/native,60fc936d-2eb0-4543-8a13-911c750a1dfc,rules/windows/process_creation/proc_creation_win_at_interactive_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,614cf376-6651-47c4-9dcc-6b9527f749f4,rules/windows/builtin/security/win_security_susp_scheduled_task_update.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,62510e69-616b-4078-b371-847da438cc03,rules/windows/process_creation/proc_creation_win_net_view_share_and_sessions_enum.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,63332011-f057-496c-ad8d-d2b6afb27f96,rules-threat-hunting/windows/process_creation/proc_creation_win_tasklist_basic_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,69aeb277-f15f-4d2d-b32a-55e883609563,rules/windows/builtin/security/win_security_disable_event_auditing.yml,20,0,20,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,6c8fbee5-dee8-49bc-851d-c3142d02aa47,rules/windows/process_creation/proc_creation_win_sc_sdset_allow_service_changes.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,6d444368-6da1-43fe-b2fc-44202430480e,rules/windows/builtin/dns_server/win_dns_server_failed_dns_zone_transfer.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,6f8b3439-a203-45dc-a88b-abf57ea15ccf,rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_powershell_obfuscation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,73bba97f-a82d-42ce-b315-9182e76c57b1,rules/windows/process_creation/proc_creation_win_regedit_import_keys.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,749c9f5e-b353-4b90-a9c1-05243357ca4b,rules/windows/builtin/security/account_management/win_security_susp_privesc_kerberos_relay_over_ldap.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,782d6f3e-4c5d-4b8c-92a3-1d05fed72e63,rules/windows/process_creation/proc_creation_win_netsh_port_forwarding_3389.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,7be5fb68-f9ef-476d-8b51-0256ebece19e,rules/windows/process_creation/proc_creation_win_hostname_execution.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,7f103213-a04e-4d59-8261-213dddf22314,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_audit_log.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,85c312b7-f44d-4a51-a024-d671c40b49fc,rules/windows/process_creation/proc_creation_win_sc_disable_service.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,85ff530b-261d-48c6-a441-facaa2e81e48,rules/windows/process_creation/proc_creation_win_sc_create_service.yml,4,1,3,0,L3,harness run of the same engine differs too
+chainsaw/native,86085955-ea48-42a2-9dd3-85d4c36b167d,rules-threat-hunting/windows/process_creation/proc_creation_win_taskkill_execution.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,869b9ca7-9ea2-4a5a-8325-e80e62f75445,rules/windows/process_creation/proc_creation_win_mssql_susp_child_process.yml,70,1,69,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180,rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level.yml,2,1,1,0,L3,harness run of the same engine differs too
+chainsaw/native,89f75308-5b1b-4390-b2d8-d6b2340efaf8,rules/windows/process_creation/proc_creation_win_wbadmin_delete_backups.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,8e0bb260-d4b2-4fff-bb8d-3f82118e6892,rules/windows/process_creation/proc_creation_win_cmd_redirection_susp_folder.yml,71,0,71,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,92626ddd-662c-49e3-ac59-f6535f12d189,rules/windows/process_creation/proc_creation_win_schtasks_creation.yml,8,6,2,0,L3,harness run of the same engine differs too
+chainsaw/native,94dc4390-6b7c-4784-8ffc-335334404650,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,98c5aeef-32d5-492f-b174-64a691896d25,rules/windows/process_creation/proc_creation_win_sc_sdset_modification.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,9b0b7ac3-6223-47aa-a3fd-e8f211e637db,rules/windows/process_creation/proc_creation_win_reg_service_imagepath_change.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,9bd04a79-dabe-4f1f-a5ff-92430265c96b,rules/windows/process_creation/proc_creation_win_susp_priv_escalation_via_named_pipe.yml,6,1,5,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,9cd55b6c-430a-4fa9-96f4-7cadf5229e9f,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_event_log_query.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,a58353df-af43-4753-bad0-cd83ef35eef5,rules/windows/process_creation/proc_creation_win_ntdsutil_susp_usage.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,a6a39bdb-935c-4f0a-ab77-35f4bbf44d33,rules/windows/process_creation/proc_creation_win_powershell_script_exec_from_temp_folder.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,a70dcb37-3bee-453a-99df-d0c683151be6,rules/windows/process_creation/proc_creation_win_netsh_fw_set_rule.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,a7c3d773-caef-227e-a7e7-c2f13c622329,rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml,14,2,12,0,L3,harness run of the same engine differs too
+chainsaw/native,ab4561b1-6c7e-48a7-ad08-087cfb9ce8f1,rules/windows/builtin/security/win_security_disable_event_auditing_critical.yml,22,0,22,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,acf2807c-805b-4042-aab9-f86b6ba9cb2b,rules-threat-hunting/windows/process_creation/proc_creation_win_csc_compilation.yml,27,0,27,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,b9d9cc83-380b-4ba3-8d8f-60c0e7e2930c,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd_patterns.yml,3,1,2,0,L3,harness run of the same engine differs too
+chainsaw/native,bafd07c6-3ea5-454a-b4be-058fbb073de7,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_parent_execute_itself.yml,81,0,81,0,L0,unsupported modifiers - fieldref
+chainsaw/native,beaa66d6-aa1b-4e3c-80f5-e0145369bfaf,rules/windows/process_creation/proc_creation_win_susp_eventlog_content_recon.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c2c76b77-32be-4d1f-82c9-7e544bdfe0eb,rules/windows/process_creation/proc_creation_win_secedit_execution.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c3a99af4-35a9-4668-879e-c09aeb4f2bdf,rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml,18,6,12,0,L3,harness run of the same engine differs too
+chainsaw/native,c75309a3-59f8-4a8d-9c2c-4c927ad50555,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_exfil_and_tunneling_tool_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c7c8aa1c-5aff-408e-828b-998e3620b341,rules/windows/builtin/application/msiinstaller/win_msi_install_from_susp_locations.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c7d16cae-aaf3-42e5-9c1c-fb8553faa6fa,rules/windows/builtin/msexchange/win_exchange_transportagent_failed.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c86133ad-4725-4bd0-8170-210788e0a7ba,rules/windows/process_creation/proc_creation_win_powershell_webclient_casing.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c8da0dfd-4ed0-4b68-962d-13c9c884384e,rules/windows/process_creation/proc_creation_win_lsass_process_clone.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,c947b146-0abc-4c87-9c64-b17e9d7274a2,rules/windows/process_creation/proc_creation_win_susp_shadow_copies_deletion.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,ca2092a1-c273-4878-9b4b-0d60115bf5ea,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,cbe51394-cd93-4473-b555-edf0144952d9,rules/windows/builtin/dns_server/win_dns_server_susp_server_level_plugin_dll.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,cc36992a-4671-4f21-a91d-6c2b72a2edf5,rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml,14,0,14,0,L3,harness run of the same engine differs too
+chainsaw/native,cd219ff3-fa99-45d4-8380-a7d15116c6dc,rules/windows/process_creation/proc_creation_win_net_user_add.yml,10,0,10,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,cdc8da7d-c303-42f8-b08c-b4ab47230263,rules/windows/network_connection/net_connection_win_rundll32_net_connections.yml,1,0,1,0,L0,unsupported modifiers - cidr
+chainsaw/native,cea72823-df4d-4567-950c-0b579eaf0846,rules/windows/process_creation/proc_creation_win_wscript_cscript_mshta_dropper.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d059842b-6b9d-4ed1-b5c3-5b89143c6ede,rules/windows/process_creation/proc_creation_win_bitsadmin_download.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d08dd86f-681e-4a00-a92c-1db218754417,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml,5,0,5,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d0d28567-4b9a-45e2-8bbc-fb1b66a1f7f6,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_abnormal_commandline_size.yml,26,4,22,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d7bcd677-645d-4691-a8d4-7a5602b780d1,rules/windows/process_creation/proc_creation_win_powershell_cmdline_special_characters.yml,20,2,18,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,rules/windows/process_creation/proc_creation_win_net_groups_and_accounts_recon.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,d99b79d2-0a6f-4f46-ad8b-260b6e17f982,rules/windows/builtin/security/win_security_audit_log_cleared.yml,69,0,69,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,dcaa3f04-70c3-427a-80b4-b870d73c94c4,rules/windows/process_creation/proc_creation_win_csc_susp_dynamic_compilation.yml,27,0,27,0,L3,harness run of the same engine differs too
+chainsaw/native,e4b6d2a7-d8a4-4f19-acbd-943c16d90647,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_susp_child_processes.yml,5,4,1,0,L3,harness run of the same engine differs too
+chainsaw/native,e5ac86dd-2da1-454b-be74-05d26c769d7d,rules/windows/builtin/security/win_security_default_domain_gpo_modification.yml,22,0,22,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,e6e88853-5f20-4c4a-8d26-cd469fd8d31f,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse.yml,8,0,8,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,eeb2e3dc-c1f4-40dd-9bd5-149ee465ad50,rules-threat-hunting/windows/create_remote_thread/create_remote_thread_win_powershell_generic.yml,93,0,93,0,L3,harness run of the same engine differs too
+chainsaw/native,f117933c-980c-4f78-b384-e3d838111165,rules/windows/process_creation/proc_creation_win_net_use_mount_share.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,f1f3bf22-deb2-418d-8cce-e1a45e46a5bd,rules/windows/process_creation/proc_creation_win_mmc_mmc20_lateral_movement.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,f2c64357-b1d2-41b7-849f-34d2682c0fad,rules/windows/process_creation/proc_creation_win_schtasks_susp_pattern.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,f4bbd493-b796-416e-bbf2-121235348529,rules/windows/process_creation/proc_creation_win_powershell_non_interactive_execution.yml,326,19,307,0,L3,harness run of the same engine differs too
+chainsaw/native,f63b56ee-3f79-4b8a-97fb-5c48007e8573,rules/windows/process_creation/proc_creation_win_dnscmd_install_new_server_level_plugin_dll.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,f956c7c1-0f60-4bc5-b7d7-b39ab3c08908,rules/windows/process_creation/proc_creation_win_pktmon_execution.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,fb843269-508c-4b76-8b8d-88679db22ce7,rules/windows/process_creation/proc_creation_win_powershell_encode.yml,4,1,3,0,L1/L2,harness run of the same engine agrees with the reference
+chainsaw/native,fdfcbd78-48f1-4a4b-90ac-d82241e368c5,rules/windows/process_creation/proc_creation_win_sysinternals_psexesvc.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/harness,08200f85-2678-463e-9c32-88dce2f073d1,rules/windows/builtin/application/mssqlserver/win_mssql_add_sysadmin_account.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,100ef69e-3327-481c-8e5c-6d80d9507556,rules/windows/builtin/system/microsoft_windows_eventlog/win_system_susp_eventlog_cleared.yml,97,0,97,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,1d61f71d-59d2-479e-9562-4ff5f4ead16b,rules/windows/builtin/system/service_control_manager/win_system_service_install_susp.yml,7,0,7,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,218d2855-2bba-4f61-9c85-81d0ea63ac71,rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon.yml,16,0,16,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,26481afe-db26-4228-b264-25a29fe6efc7,rules/windows/builtin/system/service_control_manager/win_system_service_install_uncommon.yml,6,0,6,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,350dfb37-3706-4cdc-9e2e-5e24bc3a46df,rules/windows/builtin/application/mssqlserver/win_mssql_disable_audit_settings.yml,6,0,6,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,42c575ea-e41e-41f1-b248-8093c3e82a28,rules/windows/builtin/system/service_control_manager/win_system_service_install_sysinternals_psexec.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,48d91a3a-2363-43ba-a456-ca71ac3da5c2,rules/windows/builtin/application/microsoft-windows_audit_cve/win_audit_cve.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,4976aa50-8f41-45c6-8b15-ab3fc10e79ed,rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml,2,0,2,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,52a85084-6989-40c3-8f32-091e12e13f09,rules/windows/builtin/system/service_control_manager/win_system_hack_smbexec.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,5594e67a-7f92-4a04-b65d-1a42fd824a60,rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml,2,0,2,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,5a105d34-05fc-401e-8553-272b45c1522d,rules/windows/builtin/system/service_control_manager/win_system_cobaltstrike_service_installs.yml,6,0,6,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,5e993621-67d4-488a-b9ae-b420d08b96cb,rules/windows/builtin/system/service_control_manager/win_system_susp_service_installation_folder.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,70f00d10-60b2-4f34-b9a0-dc3df3fe762a,rules/windows/builtin/system/service_control_manager/win_system_susp_service_installation_script.yml,250,0,250,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,7f103213-a04e-4d59-8261-213dddf22314,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_audit_log.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,843544a7-56e0-4dcc-a44f-5cc266dd97d6,rules/windows/builtin/system/service_control_manager/win_system_meterpreter_or_cobaltstrike_getsystem_service_installation.yml,6,0,6,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,8eef149c-bd26-49f2-9e5a-9b00e3af499b,rules/windows/builtin/security/account_management/win_security_pass_the_hash_2.yml,5,48,0,43,L3,
+hayabusa/harness,94771a71-ba41-4b6e-a757-b531372eaab6,rules/windows/process_creation/proc_creation_win_browsers_inline_file_download.yml,0,1,0,1,L3,
+hayabusa/harness,94dc4390-6b7c-4784-8ffc-335334404650,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,a2e5019d-a658-4c6a-92bf-7197b54e2cae,rules/windows/builtin/system/service_control_manager/win_system_powershell_script_installed_as_service.yml,250,0,250,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,acfa2210-0d71-4eeb-b477-afab494d596c,rules/windows/builtin/system/service_control_manager/win_system_service_terminated_error_generic.yml,4,0,4,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,c7c8aa1c-5aff-408e-828b-998e3620b341,rules/windows/builtin/application/msiinstaller/win_msi_install_from_susp_locations.yml,4,0,4,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,d08dd86f-681e-4a00-a92c-1db218754417,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml,5,0,5,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,d26ce60c-2151-403c-9a42-49420d87b5e4,rules/windows/builtin/system/service_control_manager/win_system_service_install_hacktools.yml,1,0,1,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,d99b79d2-0a6f-4f46-ad8b-260b6e17f982,rules/windows/builtin/security/win_security_audit_log_cleared.yml,69,0,69,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/harness,e6e88853-5f20-4c4a-8d26-cd469fd8d31f,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse.yml,8,0,8,0,L2,Hayabusa's JSON reader takes Provider_Name from SourceName
+hayabusa/native,02030f2f-6199-49ec-b258-ea71b07e03dc,rules/windows/process_creation/proc_creation_win_powershell_malicious_cmdlets.yml,20,0,20,0,L0,no converted copy
+hayabusa/native,02d1d718-dd13-41af-989d-ea85c7fab93f,rules/windows/create_remote_thread/create_remote_thread_win_susp_relevant_source_image.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,06d71506-7beb-4f22-8888-e2e5e2ca7fd8,rules/windows/builtin/win_alert_mimikatz_keywords.yml,33,0,33,0,L0,no converted copy
+hayabusa/native,08249dc0-a28d-4555-8ba5-9255a198e08c,rules/windows/network_connection/net_connection_win_wscript_cscript_local_connection.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,0a98a10c-685d-4ab0-bddc-b6bdd1d48458,rules/windows/process_creation/proc_creation_win_userinit_uncommon_child_processes.yml,1,3,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,0badd08f-c6a3-4630-90d3-6875cca440be,rules/windows/builtin/security/win_security_user_logoff.yml,63,0,63,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,0f017df3-8f5a-414f-ad6b-24aff1128278,rules/windows/powershell/powershell_script/posh_ps_susp_clear_eventlog.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,0f06a3a5-6a09-413f-8743-e6cf35561297,rules/windows/wmi_event/sysmon_wmi_event_subscription.yml,17,0,17,0,L0,no converted copy
+hayabusa/native,0f63e1ef-1eb9-4226-9d54-8927ca08520a,rules/windows/builtin/security/account_management/win_security_admin_rdp_login.yml,1,0,1,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,100ef69e-3327-481c-8e5c-6d80d9507556,rules/windows/builtin/system/microsoft_windows_eventlog/win_system_susp_eventlog_cleared.yml,97,0,97,0,L0,no converted copy
+hayabusa/native,1139d2e2-84b1-4226-b445-354492eba8ba,rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,1277f594-a7d1-4f28-a2d3-73af5cbeab43,rules/windows/file/file_event/file_event_win_shell_write_susp_directory.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,14c71865-6cd3-44ae-adaa-1db923fae5f2,rules/windows/powershell/powershell_script/posh_ps_tamper_windows_defender_set_mp.yml,4,0,4,0,L0,no converted copy
+hayabusa/native,17a1be64-8d88-40bf-b5ff-a4f7a50ebcc8,rules/windows/process_creation/proc_creation_win_susp_service_creation.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,1d61f71d-59d2-479e-9562-4ff5f4ead16b,rules/windows/builtin/system/service_control_manager/win_system_service_install_susp.yml,7,12,0,5,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native,1e33157c-53b1-41ad-bbcc-780b80b58288,rules-threat-hunting/windows/process_creation/proc_creation_win_wscript_cscript_script_exec.yml,62,0,62,0,L0,no converted copy
+hayabusa/native,21d856f9-9281-4ded-9377-51a1a6e2a432,rules/windows/process_creation/proc_creation_win_registry_logon_script.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,224f140f-3553-4cd1-af78-13d81bf9f7cc,rules/windows/process_creation/proc_creation_win_tscon_rdp_session_hijacking.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,23b71bc5-953e-4971-be4c-c896cda73fc2,rules/windows/sysmon/sysmon_file_block_executable.yml,4,0,4,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,259e5a6a-b8d2-4c38-86e2-26c5e651361d,rules/windows/file/file_event/file_event_win_sysinternals_psexec_service.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,25ffa65d-76d8-4da5-a832-3f2b0136e133,rules/windows/registry/registry_set/registry_set_pua_sysinternals_execution_via_eula.yml,2,5,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,26481afe-db26-4228-b264-25a29fe6efc7,rules/windows/builtin/system/service_control_manager/win_system_service_install_uncommon.yml,6,0,6,0,L0,no converted copy
+hayabusa/native,2704ab9e-afe2-4854-a3b1-0c0706d03578,rules/windows/process_creation/proc_creation_win_hktl_dumpert.yml,1,4,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,2a926e6a-4b81-4011-8a96-e36cc8c04302,rules/windows/builtin/security/win_security_powershell_script_installed_as_service.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,2fdefcb3-dbda-401e-ae23-f0db027628bc,rules/windows/process_creation/proc_creation_win_cmd_sticky_key_like_backdoor_execution.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,3037d961-21e9-4732-b27a-637bcc7bf539,rules/windows/process_creation/proc_creation_win_conhost_legacy_option.yml,0,71,0,71,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,32e19d25-4aed-4860-a55a-be99cb0bf7ed,rules/windows/builtin/security/win_security_possible_dc_shadow.yml,8,0,8,0,L0,no converted copy
+hayabusa/native,3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55,rules/windows/registry/registry_delete/registry_delete_runmru.yml,1,25,0,24,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,3b6ab547-8ec2-4991-b9d2-2b06702a48d7,rules/windows/process_creation/proc_creation_win_powershell_download_patterns.yml,21,20,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,3c89a1e8-0fba-449e-8f1b-8409d6267ec8,rules/windows/process_creation/proc_creation_win_wmic_susp_process_creation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,41504465-5e3a-4a5b-a5b4-2a0baadd4463,rules/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe_susp_location.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,42c575ea-e41e-41f1-b248-8093c3e82a28,rules/windows/builtin/system/service_control_manager/win_system_service_install_sysinternals_psexec.yml,1,7,1,7,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native,438025f9-5856-4663-83f7-52f878a70a50,rules/windows/process_creation/proc_creation_win_office_susp_child_processes.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,4976aa50-8f41-45c6-8b15-ab3fc10e79ed,rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml,2,3,0,1,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native,4b60e527-ec73-4b47-8cb3-f02ad927ca65,rules-threat-hunting/windows/builtin/security/win_security_file_access_browser_credential.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6,rules/windows/builtin/msexchange/win_exchange_transportagent.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,526be59f-a573-4eea-b5f7-f0973207634d,rules/windows/process_creation/proc_creation_win_wmic_process_creation.yml,1,2,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,57b649ef-ff42-4fb0-8bf6-62da243a1708,rules/windows/builtin/windefend/win_defender_threat.yml,11,0,11,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,5a105d34-05fc-401e-8553-272b45c1522d,rules/windows/builtin/system/service_control_manager/win_system_cobaltstrike_service_installs.yml,6,9,0,3,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native,611eab06-a145-4dfa-a295-3ccc5c20f59a,rules/windows/builtin/security/win_security_ad_replication_machine_account.yml,15,23,0,8,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,639c9081-f482-47d3-a0bd-ddee3d4ecd76,rules/windows/process_creation/proc_creation_win_wbadmin_delete_all_backups.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,66b6be3d-55d0-4f47-9855-d69df21740ea,rules/windows/builtin/security/win_security_user_creation.yml,12,0,12,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,66d31e5f-52d6-40a4-9615-002d3789a119,rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_source_image.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,692f0bec-83ba-4d04-af7e-e884a96059b6,rules/windows/process_creation/proc_creation_win_wmiprvse_spawns_powershell.yml,2,4,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,69aeb277-f15f-4d2d-b32a-55e883609563,rules/windows/builtin/security/win_security_disable_event_auditing.yml,20,22,20,22,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,6d444368-6da1-43fe-b2fc-44202430480e,rules/windows/builtin/dns_server/win_dns_server_failed_dns_zone_transfer.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,754ed792-634f-40ae-b3bc-e0448d33f695,rules/windows/process_creation/proc_creation_win_powershell_susp_parent_process.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,7b449a5e-1db5-4dd0-a2dc-4e3a67282538,rules/windows/builtin/security/win_security_hidden_user_creation.yml,4,0,4,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,7cccd811-7ae9-4ebe-9afd-cb5c406b824b,rules/windows/process_creation/proc_creation_win_sysinternals_eula_accepted.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,81325ce1-be01-4250-944f-b4789644556f,rules/windows/process_creation/proc_creation_win_schtasks_env_folder.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,83809e84-4475-4b69-bc3e-4aad8568612f,rules/windows/process_creation/proc_creation_win_powershell_msexchange_transport_agent.yml,0,2,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,855bc8b5-2ae8-402e-a9ed-b889e6df1900,rules/windows/process_creation/proc_creation_win_susp_copy_lateral_movement.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,89819aa4-bbd6-46bc-88ec-c7f7fe30efa6,rules/windows/powershell/powershell_script/posh_ps_malicious_commandlets.yml,7,27,0,20,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,89f75308-5b1b-4390-b2d8-d6b2340efaf8,rules/windows/process_creation/proc_creation_win_wbadmin_delete_backups.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,8ac03a65-6c84-4116-acad-dc1558ff7a77,rules/windows/sysmon/sysmon_config_modification.yml,3,0,3,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,8e0bb260-d4b2-4fff-bb8d-3f82118e6892,rules/windows/process_creation/proc_creation_win_cmd_redirection_susp_folder.yml,71,0,71,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,8eef149c-bd26-49f2-9e5a-9b00e3af499b,rules/windows/builtin/security/account_management/win_security_pass_the_hash_2.yml,5,48,0,43,L3,harness run of the same engine differs too
+hayabusa/native,93d94efc-d7ad-4161-ad7d-1638c4f908d8,rules/windows/file/file_event/file_event_win_hktl_dumpert.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,94771a71-ba41-4b6e-a757-b531372eaab6,rules/windows/process_creation/proc_creation_win_browsers_inline_file_download.yml,0,1,0,1,L3,harness run of the same engine differs too
+hayabusa/native,992a6cae-db6a-43c8-9cec-76d7195c96fc,rules/windows/network_connection/net_connection_win_wscript_cscript_outbound_connection.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,99b97608-3e21-4bfe-8217-2a127c396a0e,rules/windows/create_remote_thread/create_remote_thread_win_powershell_susp_targets.yml,0,93,0,93,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,9bd04a79-dabe-4f1f-a5ff-92430265c96b,rules/windows/process_creation/proc_creation_win_susp_priv_escalation_via_named_pipe.yml,6,0,6,0,L0,no converted copy
+hayabusa/native,9d5a1274-922a-49d0-87f3-8c653483b909,rules/windows/process_creation/proc_creation_win_wmic_recon_system_info_uncommon.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,9fc51a3c-81b3-4fa7-b35f-7c02cf10fd2d,rules/windows/process_creation/proc_creation_win_susp_web_request_cmd_and_cmdlets.yml,3,6,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,a2e5019d-a658-4c6a-92bf-7197b54e2cae,rules/windows/builtin/system/service_control_manager/win_system_powershell_script_installed_as_service.yml,250,253,0,3,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native,a58353df-af43-4753-bad0-cd83ef35eef5,rules/windows/process_creation/proc_creation_win_ntdsutil_susp_usage.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,a5a2d357-1ab8-4675-a967-ef9990a59391,rules/windows/file/file_event/file_event_win_lsass_default_dump_file_names.yml,5,10,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,a7df0e9e-91a5-459a-a003-4cde67c2ff5d,rules/windows/registry/registry_set/registry_set_runmru_susp_command_execution.yml,0,5,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,aa2efee7-34dd-446e-8a37-40790a66efd7,rules/windows/process_creation/proc_creation_win_susp_recon.yml,0,71,0,71,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,ab4561b1-6c7e-48a7-ad08-087cfb9ce8f1,rules/windows/builtin/security/win_security_disable_event_auditing_critical.yml,22,20,22,20,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,acf2807c-805b-4042-aab9-f86b6ba9cb2b,rules-threat-hunting/windows/process_creation/proc_creation_win_csc_compilation.yml,27,0,27,0,L0,no converted copy
+hayabusa/native,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,rules/windows/file/file_event/file_event_win_shell_write_susp_files_extensions.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,baca5663-583c-45f9-b5dc-ea96a22ce542,rules/windows/registry/registry_event/registry_event_stickykey_like_backdoor.yml,8,10,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,be344333-921d-4c4d-8bb8-e584cf584780,rules/windows/process_creation/proc_creation_win_eventvwr_susp_child_process.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,c1337eb8-921a-4b59-855b-4ba188ddcc42,rules/windows/powershell/powershell_script/posh_ps_susp_win32_shadowcopy_deletion.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,c265cf08-3f99-46c1-8d59-328247057d57,rules/windows/builtin/security/win_security_user_added_to_local_administrators.yml,5,0,5,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,c27515df-97a9-4162-8a60-dc0eeb51b775,rules/windows/process_creation/proc_creation_win_office_onenote_susp_child_processes.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,c7da8edc-49ae-45a2-9e61-9fd860e4e73d,rules/windows/registry/registry_set/registry_set_pua_sysinternals_susp_execution_via_eula.yml,2,0,2,0,L0,no converted copy
+hayabusa/native,cc36992a-4671-4f21-a91d-6c2b72a2edf5,rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml,14,15,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,cea72823-df4d-4567-950c-0b579eaf0846,rules/windows/process_creation/proc_creation_win_wscript_cscript_mshta_dropper.yml,4,64,0,60,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,d21374ff-f574-44a7-9998-4a8c8bf33d7d,rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml,15,18,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,d7a95147-145f-4678-b85d-d1ff4a3bb3f6,rules/windows/builtin/security/win_security_cobaltstrike_service_installs.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,d85ecdd7-b855-4e6e-af59-d9c78b5b861e,rules-threat-hunting/windows/process_creation/proc_creation_win_wmic_recon_system_info.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,d99b79d2-0a6f-4f46-ad8b-260b6e17f982,rules/windows/builtin/security/win_security_audit_log_cleared.yml,69,0,69,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native,dcdbc940-0bff-46b2-95f3-2d73f848e33b,rules/windows/process_creation/proc_creation_win_spoolsv_susp_child_processes.yml,1,2,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,e61e8a88-59a9-451c-874e-70fcc9740d67,rules/windows/registry/registry_set/registry_set_dns_server_level_plugin_dll.yml,0,5,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,e6c54d94-498c-4562-a37c-b469d8e9a275,rules/windows/process_creation/proc_creation_win_powershell_susp_download_patterns.yml,20,21,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,ec19ebab-72dc-40e1-9728-4c0b805d722c,rules/windows/powershell/powershell_classic/posh_pc_tamper_windows_defender_set_mp.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,ed74fe75-7594-4b4b-ae38-e38e3fd2eb23,rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml,4,6,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,eeb2e3dc-c1f4-40dd-9bd5-149ee465ad50,rules-threat-hunting/windows/create_remote_thread/create_remote_thread_win_powershell_generic.yml,93,0,93,0,L0,no converted copy
+hayabusa/native,f0d1feba-4344-4ca9-8121-a6c97bd6df52,rules/windows/builtin/security/win_security_mal_creddumper.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,f35c5d71-b489-4e22-a115-f003df287317,rules/windows/process_creation/proc_creation_win_hktl_cobaltstrike_process_patterns.yml,0,6,0,6,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,f3f3a972-f982-40ad-b63c-bca6afdfad7c,rules-threat-hunting/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe.yml,5,2,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,f5d19838-41b5-476c-98d8-ba8af4929ee2,rules/windows/process_creation/proc_creation_win_susp_copy_system_dir_lolbin.yml,3,0,3,0,L0,no converted copy
+hayabusa/native,f63b56ee-3f79-4b8a-97fb-5c48007e8573,rules/windows/process_creation/proc_creation_win_dnscmd_install_new_server_level_plugin_dll.yml,1,0,1,0,L0,no converted copy
+hayabusa/native,f9d091f6-f1c7-4873-a24f-050b4a02b4dd,rules-threat-hunting/windows/registry/registry_set/registry_set_runmru_command_execution.yml,5,0,5,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native,ffa6861c-4461-4f59-8a41-578c39f3f23e,rules/windows/process_creation/proc_creation_win_susp_lsass_dmp_cli_keywords.yml,5,0,5,0,L0,no converted copy
+hayabusa/native,fff9d2b7-e11c-4a69-93d3-40ef66189767,rules/windows/process_creation/proc_creation_win_susp_copy_system_dir.yml,1,3,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,02030f2f-6199-49ec-b258-ea71b07e03dc,rules/windows/process_creation/proc_creation_win_powershell_malicious_cmdlets.yml,20,0,20,0,L0,no converted copy
+hayabusa/native-all,02d1d718-dd13-41af-989d-ea85c7fab93f,rules/windows/create_remote_thread/create_remote_thread_win_susp_relevant_source_image.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,06d71506-7beb-4f22-8888-e2e5e2ca7fd8,rules/windows/builtin/win_alert_mimikatz_keywords.yml,33,0,33,0,L0,no converted copy
+hayabusa/native-all,08249dc0-a28d-4555-8ba5-9255a198e08c,rules/windows/network_connection/net_connection_win_wscript_cscript_local_connection.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,0a98a10c-685d-4ab0-bddc-b6bdd1d48458,rules/windows/process_creation/proc_creation_win_userinit_uncommon_child_processes.yml,1,3,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,0badd08f-c6a3-4630-90d3-6875cca440be,rules/windows/builtin/security/win_security_user_logoff.yml,63,0,63,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,0f017df3-8f5a-414f-ad6b-24aff1128278,rules/windows/powershell/powershell_script/posh_ps_susp_clear_eventlog.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,0f06a3a5-6a09-413f-8743-e6cf35561297,rules/windows/wmi_event/sysmon_wmi_event_subscription.yml,17,0,17,0,L0,no converted copy
+hayabusa/native-all,0f63e1ef-1eb9-4226-9d54-8927ca08520a,rules/windows/builtin/security/account_management/win_security_admin_rdp_login.yml,1,0,1,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,100ef69e-3327-481c-8e5c-6d80d9507556,rules/windows/builtin/system/microsoft_windows_eventlog/win_system_susp_eventlog_cleared.yml,97,0,97,0,L0,no converted copy
+hayabusa/native-all,1139d2e2-84b1-4226-b445-354492eba8ba,rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,1277f594-a7d1-4f28-a2d3-73af5cbeab43,rules/windows/file/file_event/file_event_win_shell_write_susp_directory.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,14c71865-6cd3-44ae-adaa-1db923fae5f2,rules/windows/powershell/powershell_script/posh_ps_tamper_windows_defender_set_mp.yml,4,0,4,0,L0,no converted copy
+hayabusa/native-all,17a1be64-8d88-40bf-b5ff-a4f7a50ebcc8,rules/windows/process_creation/proc_creation_win_susp_service_creation.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,1d61f71d-59d2-479e-9562-4ff5f4ead16b,rules/windows/builtin/system/service_control_manager/win_system_service_install_susp.yml,7,12,0,5,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,1e33157c-53b1-41ad-bbcc-780b80b58288,rules-threat-hunting/windows/process_creation/proc_creation_win_wscript_cscript_script_exec.yml,62,0,62,0,L0,no converted copy
+hayabusa/native-all,21d856f9-9281-4ded-9377-51a1a6e2a432,rules/windows/process_creation/proc_creation_win_registry_logon_script.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,224f140f-3553-4cd1-af78-13d81bf9f7cc,rules/windows/process_creation/proc_creation_win_tscon_rdp_session_hijacking.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,23b71bc5-953e-4971-be4c-c896cda73fc2,rules/windows/sysmon/sysmon_file_block_executable.yml,4,0,4,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,259e5a6a-b8d2-4c38-86e2-26c5e651361d,rules/windows/file/file_event/file_event_win_sysinternals_psexec_service.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,25ffa65d-76d8-4da5-a832-3f2b0136e133,rules/windows/registry/registry_set/registry_set_pua_sysinternals_execution_via_eula.yml,2,5,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,26481afe-db26-4228-b264-25a29fe6efc7,rules/windows/builtin/system/service_control_manager/win_system_service_install_uncommon.yml,6,0,6,0,L0,no converted copy
+hayabusa/native-all,2704ab9e-afe2-4854-a3b1-0c0706d03578,rules/windows/process_creation/proc_creation_win_hktl_dumpert.yml,1,4,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,2a926e6a-4b81-4011-8a96-e36cc8c04302,rules/windows/builtin/security/win_security_powershell_script_installed_as_service.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,2fdefcb3-dbda-401e-ae23-f0db027628bc,rules/windows/process_creation/proc_creation_win_cmd_sticky_key_like_backdoor_execution.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,3037d961-21e9-4732-b27a-637bcc7bf539,rules/windows/process_creation/proc_creation_win_conhost_legacy_option.yml,0,71,0,71,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,32e19d25-4aed-4860-a55a-be99cb0bf7ed,rules/windows/builtin/security/win_security_possible_dc_shadow.yml,8,0,8,0,L0,no converted copy
+hayabusa/native-all,36d88494-1d43-4dc0-b3fa-35c8fea0ca9d,rules/windows/process_creation/proc_creation_win_hktl_createminidump.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,3a9b8c1e-5b2e-4f7a-9d1c-2a7f3b6e1c55,rules/windows/registry/registry_delete/registry_delete_runmru.yml,1,25,0,24,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,3b6ab547-8ec2-4991-b9d2-2b06702a48d7,rules/windows/process_creation/proc_creation_win_powershell_download_patterns.yml,21,20,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,3c89a1e8-0fba-449e-8f1b-8409d6267ec8,rules/windows/process_creation/proc_creation_win_wmic_susp_process_creation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,41504465-5e3a-4a5b-a5b4-2a0baadd4463,rules/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe_susp_location.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,42c575ea-e41e-41f1-b248-8093c3e82a28,rules/windows/builtin/system/service_control_manager/win_system_service_install_sysinternals_psexec.yml,1,9,1,9,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,438025f9-5856-4663-83f7-52f878a70a50,rules/windows/process_creation/proc_creation_win_office_susp_child_processes.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,4976aa50-8f41-45c6-8b15-ab3fc10e79ed,rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml,2,3,0,1,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6,rules/windows/builtin/msexchange/win_exchange_transportagent.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,526be59f-a573-4eea-b5f7-f0973207634d,rules/windows/process_creation/proc_creation_win_wmic_process_creation.yml,1,2,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,57b649ef-ff42-4fb0-8bf6-62da243a1708,rules/windows/builtin/windefend/win_defender_threat.yml,11,0,11,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,5a105d34-05fc-401e-8553-272b45c1522d,rules/windows/builtin/system/service_control_manager/win_system_cobaltstrike_service_installs.yml,6,9,0,3,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,611eab06-a145-4dfa-a295-3ccc5c20f59a,rules/windows/builtin/security/win_security_ad_replication_machine_account.yml,15,23,0,8,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,639c9081-f482-47d3-a0bd-ddee3d4ecd76,rules/windows/process_creation/proc_creation_win_wbadmin_delete_all_backups.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,66b6be3d-55d0-4f47-9855-d69df21740ea,rules/windows/builtin/security/win_security_user_creation.yml,12,0,12,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,66d31e5f-52d6-40a4-9615-002d3789a119,rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_source_image.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,692f0bec-83ba-4d04-af7e-e884a96059b6,rules/windows/process_creation/proc_creation_win_wmiprvse_spawns_powershell.yml,2,4,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,69aeb277-f15f-4d2d-b32a-55e883609563,rules/windows/builtin/security/win_security_disable_event_auditing.yml,20,22,20,22,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,6d444368-6da1-43fe-b2fc-44202430480e,rules/windows/builtin/dns_server/win_dns_server_failed_dns_zone_transfer.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,754ed792-634f-40ae-b3bc-e0448d33f695,rules/windows/process_creation/proc_creation_win_powershell_susp_parent_process.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,790317c0-0a36-4a6a-a105-6e576bf99a14,rules/windows/registry/registry_set/registry_set_persistence_com_hijacking_builtin.yml,0,2,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,7b449a5e-1db5-4dd0-a2dc-4e3a67282538,rules/windows/builtin/security/win_security_hidden_user_creation.yml,4,0,4,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,7cccd811-7ae9-4ebe-9afd-cb5c406b824b,rules/windows/process_creation/proc_creation_win_sysinternals_eula_accepted.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,81325ce1-be01-4250-944f-b4789644556f,rules/windows/process_creation/proc_creation_win_schtasks_env_folder.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,83809e84-4475-4b69-bc3e-4aad8568612f,rules/windows/process_creation/proc_creation_win_powershell_msexchange_transport_agent.yml,0,2,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,855bc8b5-2ae8-402e-a9ed-b889e6df1900,rules/windows/process_creation/proc_creation_win_susp_copy_lateral_movement.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,89819aa4-bbd6-46bc-88ec-c7f7fe30efa6,rules/windows/powershell/powershell_script/posh_ps_malicious_commandlets.yml,7,27,0,20,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,89f75308-5b1b-4390-b2d8-d6b2340efaf8,rules/windows/process_creation/proc_creation_win_wbadmin_delete_backups.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,8ac03a65-6c84-4116-acad-dc1558ff7a77,rules/windows/sysmon/sysmon_config_modification.yml,3,0,3,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,8e0bb260-d4b2-4fff-bb8d-3f82118e6892,rules/windows/process_creation/proc_creation_win_cmd_redirection_susp_folder.yml,71,0,71,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,8eef149c-bd26-49f2-9e5a-9b00e3af499b,rules/windows/builtin/security/account_management/win_security_pass_the_hash_2.yml,5,48,0,43,L3,harness run of the same engine differs too
+hayabusa/native-all,93d94efc-d7ad-4161-ad7d-1638c4f908d8,rules/windows/file/file_event/file_event_win_hktl_dumpert.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,94771a71-ba41-4b6e-a757-b531372eaab6,rules/windows/process_creation/proc_creation_win_browsers_inline_file_download.yml,0,1,0,1,L3,harness run of the same engine differs too
+hayabusa/native-all,992a6cae-db6a-43c8-9cec-76d7195c96fc,rules/windows/network_connection/net_connection_win_wscript_cscript_outbound_connection.yml,0,1,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,99b97608-3e21-4bfe-8217-2a127c396a0e,rules/windows/create_remote_thread/create_remote_thread_win_powershell_susp_targets.yml,0,93,0,93,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,9bd04a79-dabe-4f1f-a5ff-92430265c96b,rules/windows/process_creation/proc_creation_win_susp_priv_escalation_via_named_pipe.yml,6,0,6,0,L0,no converted copy
+hayabusa/native-all,9d5a1274-922a-49d0-87f3-8c653483b909,rules/windows/process_creation/proc_creation_win_wmic_recon_system_info_uncommon.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,9fc51a3c-81b3-4fa7-b35f-7c02cf10fd2d,rules/windows/process_creation/proc_creation_win_susp_web_request_cmd_and_cmdlets.yml,3,6,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,a2e5019d-a658-4c6a-92bf-7197b54e2cae,rules/windows/builtin/system/service_control_manager/win_system_powershell_script_installed_as_service.yml,250,253,0,3,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,a58353df-af43-4753-bad0-cd83ef35eef5,rules/windows/process_creation/proc_creation_win_ntdsutil_susp_usage.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,a5a2d357-1ab8-4675-a967-ef9990a59391,rules/windows/file/file_event/file_event_win_lsass_default_dump_file_names.yml,5,10,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,a7df0e9e-91a5-459a-a003-4cde67c2ff5d,rules/windows/registry/registry_set/registry_set_runmru_susp_command_execution.yml,0,5,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,aa2efee7-34dd-446e-8a37-40790a66efd7,rules/windows/process_creation/proc_creation_win_susp_recon.yml,0,71,0,71,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,ab4561b1-6c7e-48a7-ad08-087cfb9ce8f1,rules/windows/builtin/security/win_security_disable_event_auditing_critical.yml,22,20,22,20,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,acf2807c-805b-4042-aab9-f86b6ba9cb2b,rules-threat-hunting/windows/process_creation/proc_creation_win_csc_compilation.yml,27,0,27,0,L0,no converted copy
+hayabusa/native-all,b8fd0e93-ff58-4cbd-8f48-1c114e342e62,rules/windows/file/file_event/file_event_win_shell_write_susp_files_extensions.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,baca5663-583c-45f9-b5dc-ea96a22ce542,rules/windows/registry/registry_event/registry_event_stickykey_like_backdoor.yml,8,10,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,be344333-921d-4c4d-8bb8-e584cf584780,rules/windows/process_creation/proc_creation_win_eventvwr_susp_child_process.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,c1337eb8-921a-4b59-855b-4ba188ddcc42,rules/windows/powershell/powershell_script/posh_ps_susp_win32_shadowcopy_deletion.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,c265cf08-3f99-46c1-8d59-328247057d57,rules/windows/builtin/security/win_security_user_added_to_local_administrators.yml,5,0,5,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,c27515df-97a9-4162-8a60-dc0eeb51b775,rules/windows/process_creation/proc_creation_win_office_onenote_susp_child_processes.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,c7da8edc-49ae-45a2-9e61-9fd860e4e73d,rules/windows/registry/registry_set/registry_set_pua_sysinternals_susp_execution_via_eula.yml,2,0,2,0,L0,no converted copy
+hayabusa/native-all,cc36992a-4671-4f21-a91d-6c2b72a2edf5,rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml,14,15,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,cea72823-df4d-4567-950c-0b579eaf0846,rules/windows/process_creation/proc_creation_win_wscript_cscript_mshta_dropper.yml,4,64,0,60,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,d08dd86f-681e-4a00-a92c-1db218754417,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml,5,75,0,70,L1-L3,the harness run of the same engine cannot see one of the rule's fields
+hayabusa/native-all,d21374ff-f574-44a7-9998-4a8c8bf33d7d,rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml,15,18,0,3,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,d7a95147-145f-4678-b85d-d1ff4a3bb3f6,rules/windows/builtin/security/win_security_cobaltstrike_service_installs.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,d85ecdd7-b855-4e6e-af59-d9c78b5b861e,rules-threat-hunting/windows/process_creation/proc_creation_win_wmic_recon_system_info.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,d99b79d2-0a6f-4f46-ad8b-260b6e17f982,rules/windows/builtin/security/win_security_audit_log_cleared.yml,69,0,69,0,L0,every converted copy is in hayabusa-rules config/exclude_rules.txt
+hayabusa/native-all,dcdbc940-0bff-46b2-95f3-2d73f848e33b,rules/windows/process_creation/proc_creation_win_spoolsv_susp_child_processes.yml,1,2,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,e61e8a88-59a9-451c-874e-70fcc9740d67,rules/windows/registry/registry_set/registry_set_dns_server_level_plugin_dll.yml,0,5,0,5,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,e6c54d94-498c-4562-a37c-b469d8e9a275,rules/windows/process_creation/proc_creation_win_powershell_susp_download_patterns.yml,20,21,0,1,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,ec19ebab-72dc-40e1-9728-4c0b805d722c,rules/windows/powershell/powershell_classic/posh_pc_tamper_windows_defender_set_mp.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,ed74fe75-7594-4b4b-ae38-e38e3fd2eb23,rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml,4,6,0,2,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,eeb2e3dc-c1f4-40dd-9bd5-149ee465ad50,rules-threat-hunting/windows/create_remote_thread/create_remote_thread_win_powershell_generic.yml,93,0,93,0,L0,no converted copy
+hayabusa/native-all,f0d1feba-4344-4ca9-8121-a6c97bd6df52,rules/windows/builtin/security/win_security_mal_creddumper.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,f35c5d71-b489-4e22-a115-f003df287317,rules/windows/process_creation/proc_creation_win_hktl_cobaltstrike_process_patterns.yml,0,6,0,6,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,f3f3a972-f982-40ad-b63c-bca6afdfad7c,rules-threat-hunting/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe.yml,5,2,3,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,f5d19838-41b5-476c-98d8-ba8af4929ee2,rules/windows/process_creation/proc_creation_win_susp_copy_system_dir_lolbin.yml,3,0,3,0,L0,no converted copy
+hayabusa/native-all,f63b56ee-3f79-4b8a-97fb-5c48007e8573,rules/windows/process_creation/proc_creation_win_dnscmd_install_new_server_level_plugin_dll.yml,1,0,1,0,L0,no converted copy
+hayabusa/native-all,f9d091f6-f1c7-4873-a24f-050b4a02b4dd,rules-threat-hunting/windows/registry/registry_set/registry_set_runmru_command_execution.yml,5,0,5,0,L1/L2,harness run of the same engine agrees with the reference
+hayabusa/native-all,ffa6861c-4461-4f59-8a41-578c39f3f23e,rules/windows/process_creation/proc_creation_win_susp_lsass_dmp_cli_keywords.yml,5,0,5,0,L0,no converted copy
+hayabusa/native-all,fff9d2b7-e11c-4a69-93d3-40ef66189767,rules/windows/process_creation/proc_creation_win_susp_copy_system_dir.yml,1,3,0,2,L1/L2,harness run of the same engine agrees with the reference
+sigma-rust/harness,01d2e2a1-5f09-44f7-9fc1-24faa7479b6d,rules/windows/process_creation/proc_creation_win_svchost_uncommon_parent_process.yml,8,98,0,90,L3,
+sigma-rust/harness,06d71506-7beb-4f22-8888-e2e5e2ca7fd8,rules/windows/builtin/win_alert_mimikatz_keywords.yml,33,10,23,0,L3,
+sigma-rust/harness,2617e7ed-adb7-40ba-b0f3-8f9945fe6c09,rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml,25,0,25,0,L0,Unknown field modifier 'i' provided
+sigma-rust/harness,4e64668a-4da1-49f5-a8df-9e2d5b866718,rules-emerging-threats/2021/Exploits/CVE-2021-1675/win_exploit_cve_2021_1675_printspooler.yml,3,2,1,0,L3,
+sigma-rust/harness,530576ee-3b62-4bce-9a03-9aac6c61788a,rules/windows/process_creation/proc_creation_win_wsl_masquerading.yml,0,1,0,1,L3,
+sigma-rust/harness,5594e67a-7f92-4a04-b65d-1a42fd824a60,rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml,2,0,2,0,L3,
+sigma-rust/harness,7cce6fc8-a07f-4d84-a53e-96e1879843c9,rules/windows/process_creation/proc_creation_win_sysinternals_tools_masquerading.yml,0,7,0,7,L3,
+sigma-rust/harness,8de1cbe8-d6f5-496d-8237-5f44a721c7a0,rules/windows/process_creation/proc_creation_win_whoami_parent_anomaly.yml,3,5,0,2,L3,
+sigma-rust/harness,8e0bb260-d4b2-4fff-bb8d-3f82118e6892,rules/windows/process_creation/proc_creation_win_cmd_redirection_susp_folder.yml,71,70,1,0,L3,
+sigma-rust/harness,94dc4390-6b7c-4784-8ffc-335334404650,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml,1,0,1,0,L3,
+sigma-rust/harness,96036718-71cc-4027-a538-d1587e0006a7,rules/windows/process_creation/proc_creation_win_susp_proc_wrong_parent.yml,9,282,0,273,L3,
+sigma-rust/harness,a29c1813-ab1f-4dde-b489-330b952e91ae,rules/windows/process_creation/proc_creation_win_susp_network_command.yml,2,0,2,0,L0,Unknown field modifier 'i' provided
+sigma-rust/harness,c3a99af4-35a9-4668-879e-c09aeb4f2bdf,rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml,18,19,0,1,L3,
+sigma-rust/harness,c7c8aa1c-5aff-408e-828b-998e3620b341,rules/windows/builtin/application/msiinstaller/win_msi_install_from_susp_locations.yml,4,0,4,0,L3,
+sigma-rust/harness,c7d16cae-aaf3-42e5-9c1c-fb8553faa6fa,rules/windows/builtin/msexchange/win_exchange_transportagent_failed.yml,2,0,2,0,L3,
+sigma-rust/harness,d08dd86f-681e-4a00-a92c-1db218754417,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml,5,0,5,0,L3,
+sigma-rust/harness,d21374ff-f574-44a7-9998-4a8c8bf33d7d,rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml,15,18,0,3,L3,
+sigma-rust/harness,d2b7a134-9c3e-4f8a-b56d-e0c1f8a29b47,rules/windows/process_creation/proc_creation_win_susp_cross_user_process_spawn.yml,0,69,0,69,L3,
+sigma-rust/harness,d4ca7c59-e9e4-42d8-bf57-91a776efcb87,rules/windows/process_creation/proc_creation_win_susp_lolbin_exec_from_non_c_drive.yml,0,112,0,112,L3,
+sigma-rust/harness,e6e88853-5f20-4c4a-8d26-cd469fd8d31f,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse.yml,8,0,8,0,L3,
+sigma-rust/harness,ebfe73c2-5bc9-4ed9-aaa8-8b54b2b4777d,rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon_from_external_network.yml,0,16,0,16,L3,
+sigma-rust/harness,f17211f1-1f24-4d0c-829f-31e28dc93cdd,rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml,1,2,0,1,L3,
+sigma-rust/harness,fd877b94-9bb5-4191-bb25-d79cbd93c167,rules/windows/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml,7,0,7,0,L0,Unknown field modifier 'i' provided
+sigma-rust/harness,fff9d2b7-e11c-4a69-93d3-40ef66189767,rules/windows/process_creation/proc_creation_win_susp_copy_system_dir.yml,1,0,1,0,L0,Unknown field modifier 'i' provided
+zircolite/harness,08200f85-2678-463e-9c32-88dce2f073d1,rules/windows/builtin/application/mssqlserver/win_mssql_add_sysadmin_account.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,100ef69e-3327-481c-8e5c-6d80d9507556,rules/windows/builtin/system/microsoft_windows_eventlog/win_system_susp_eventlog_cleared.yml,97,0,97,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,1d61f71d-59d2-479e-9562-4ff5f4ead16b,rules/windows/builtin/system/service_control_manager/win_system_service_install_susp.yml,7,0,7,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,218d2855-2bba-4f61-9c85-81d0ea63ac71,rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon.yml,16,0,16,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,26481afe-db26-4228-b264-25a29fe6efc7,rules/windows/builtin/system/service_control_manager/win_system_service_install_uncommon.yml,6,0,6,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,30a8cb77-8eb3-4cfb-8e79-ad457c5a4592,rules/windows/powershell/powershell_classic/posh_pc_renamed_powershell.yml,0,1,0,1,L3,
+zircolite/harness,350dfb37-3706-4cdc-9e2e-5e24bc3a46df,rules/windows/builtin/application/mssqlserver/win_mssql_disable_audit_settings.yml,6,0,6,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,42c575ea-e41e-41f1-b248-8093c3e82a28,rules/windows/builtin/system/service_control_manager/win_system_service_install_sysinternals_psexec.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,48d91a3a-2363-43ba-a456-ca71ac3da5c2,rules/windows/builtin/application/microsoft-windows_audit_cve/win_audit_cve.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,4976aa50-8f41-45c6-8b15-ab3fc10e79ed,rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml,2,0,2,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,52a85084-6989-40c3-8f32-091e12e13f09,rules/windows/builtin/system/service_control_manager/win_system_hack_smbexec.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,5594e67a-7f92-4a04-b65d-1a42fd824a60,rules/windows/builtin/application/msiinstaller/win_msi_install_from_web.yml,2,0,2,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,5a105d34-05fc-401e-8553-272b45c1522d,rules/windows/builtin/system/service_control_manager/win_system_cobaltstrike_service_installs.yml,6,0,6,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,5e993621-67d4-488a-b9ae-b420d08b96cb,rules/windows/builtin/system/service_control_manager/win_system_susp_service_installation_folder.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,70f00d10-60b2-4f34-b9a0-dc3df3fe762a,rules/windows/builtin/system/service_control_manager/win_system_susp_service_installation_script.yml,250,0,250,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,7f103213-a04e-4d59-8261-213dddf22314,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_audit_log.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,843544a7-56e0-4dcc-a44f-5cc266dd97d6,rules/windows/builtin/system/service_control_manager/win_system_meterpreter_or_cobaltstrike_getsystem_service_installation.yml,6,0,6,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,94dc4390-6b7c-4784-8ffc-335334404650,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse_susp_location.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,a2e5019d-a658-4c6a-92bf-7197b54e2cae,rules/windows/builtin/system/service_control_manager/win_system_powershell_script_installed_as_service.yml,250,0,250,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,acfa2210-0d71-4eeb-b477-afab494d596c,rules/windows/builtin/system/service_control_manager/win_system_service_terminated_error_generic.yml,4,0,4,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,c7c8aa1c-5aff-408e-828b-998e3620b341,rules/windows/builtin/application/msiinstaller/win_msi_install_from_susp_locations.yml,4,0,4,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,d08dd86f-681e-4a00-a92c-1db218754417,rules/windows/builtin/application/mssqlserver/win_mssql_xp_cmdshell_change.yml,5,0,5,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,d26ce60c-2151-403c-9a42-49420d87b5e4,rules/windows/builtin/system/service_control_manager/win_system_service_install_hacktools.yml,1,0,1,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,d7326048-328b-4d5e-98af-86e84b17c765,rules-threat-hunting/windows/powershell/powershell_classic/posh_pc_alternate_powershell_hosts.yml,0,2,0,2,L3,
+zircolite/harness,d99b79d2-0a6f-4f46-ad8b-260b6e17f982,rules/windows/builtin/security/win_security_audit_log_cleared.yml,69,0,69,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/harness,df9a0e0e-fedb-4d6c-8668-d765dfc92aa7,rules/windows/powershell/powershell_classic/posh_pc_wsman_com_provider_no_powershell.yml,0,1,0,1,L3,
+zircolite/harness,e6e88853-5f20-4c4a-8d26-cd469fd8d31f,rules/windows/builtin/application/esent/win_esent_ntdsutil_abuse.yml,8,0,8,0,L2,Zircolite stores JSON key Provider_Name as ProviderName
+zircolite/native,02030f2f-6199-49ec-b258-ea71b07e03dc,rules/windows/process_creation/proc_creation_win_powershell_malicious_cmdlets.yml,20,0,20,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,058f4380-962d-40a5-afce-50207d36d7e2,rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_execution_patterns.yml,13,7,6,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,09576804-7a05-458e-a817-eb718ca91f54,rules/windows/process_creation/proc_creation_win_powershell_iex_patterns.yml,12,0,12,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,0a13e132-651d-11eb-ae93-0242ac130002,rules/windows/process_creation/proc_creation_win_auditpol_susp_execution.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,0c2f8629-7129-4a8a-9897-7e0768f13ff2,rules-threat-hunting/windows/process_creation/proc_creation_win_diskshadow_script_mode.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,10c14723-61c7-4c75-92ca-9af245723ad2,rules/windows/process_creation/proc_creation_win_hktl_impacket_lateral_movement.yml,12,9,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,1228c958-e64e-4e71-92ad-7d429f4138ba,rules/windows/process_creation/proc_creation_win_susp_script_exec_from_env_folder.yml,7,6,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,17a1be64-8d88-40bf-b5ff-a4f7a50ebcc8,rules/windows/process_creation/proc_creation_win_susp_service_creation.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,183e7ea8-ac4b-4c23-9aec-b3dac4e401ac,rules-threat-hunting/windows/process_creation/proc_creation_win_net_execution.yml,31,6,25,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,19b08b1c-861d-4e75-a1ef-ea0c1baf202b,rules/windows/process_creation/proc_creation_win_certutil_download.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,1c67a717-32ba-409b-a45d-0fb704a73a81,rules/windows/process_creation/proc_creation_win_net_use_network_connections_discovery.yml,4,1,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,1e33157c-53b1-41ad-bbcc-780b80b58288,rules-threat-hunting/windows/process_creation/proc_creation_win_wscript_cscript_script_exec.yml,62,7,55,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,1e59c230-6670-45bf-83b0-98903780607e,rules/windows/process_creation/proc_creation_win_lolbin_gpscript.yml,10,4,6,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,1eeed653-dbc8-4187-ad0c-eeebb20e6599,rules/windows/process_creation/proc_creation_win_setspn_spn_enumeration.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,22e58743-4ac8-4a9f-bf19-00a0428d8c5f,rules/windows/process_creation/proc_creation_win_susp_inline_base64_mz_header.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,2a072a96-a086-49fa-bcb5-15cc5a619093,rules/windows/process_creation/proc_creation_win_net_start_service.yml,4,2,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,2afafd61-6aae-4df4-baed-139fa1f4c345,rules/windows/process_creation/proc_creation_win_ntdsutil_usage.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,2c28c248-7f50-417a-9186-a85b223010ee,rules/windows/process_creation/proc_creation_win_mshta_inline_vbscript.yml,7,6,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,2f974656-6d83-4059-bbdf-68ac5403422f,rules-emerging-threats/2022/Malware/Hermetic-Wiper/proc_creation_win_malware_hermetic_wiper_activity.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,2fdefcb3-dbda-401e-ae23-f0db027628bc,rules/windows/process_creation/proc_creation_win_cmd_sticky_key_like_backdoor_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,322ed9ec-fcab-4f67-9a34-e7c6aef43614,rules/windows/process_creation/proc_creation_win_netsh_port_forwarding.yml,5,3,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,36210e0d-5b19-485d-a087-c096088885f0,rules/windows/process_creation/proc_creation_win_powershell_susp_parameter_variation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,379fa130-190e-4c3f-b7bc-6c8e834485f3,rules/windows/process_creation/proc_creation_win_cmd_del_execution.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,38879043-7e1e-47a9-8d46-6bec88e201df,rules/windows/process_creation/proc_creation_win_sc_service_tamper_for_persistence.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,3a6586ad-127a-4d3b-a677-1e6eacdf8fde,rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,3abd6094-7027-475f-9630-8ab9be7b9725,rules/windows/process_creation/proc_creation_win_net_use_mount_admin_share.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,3b6ab547-8ec2-4991-b9d2-2b06702a48d7,rules/windows/process_creation/proc_creation_win_powershell_download_patterns.yml,21,1,20,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,42a5f1e7-9603-4f6d-97ae-3f37d130d794,rules/windows/process_creation/proc_creation_win_certutil_download_file_sharing_domains.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,4b991083-3d0e-44ce-8fc4-b254025d8d4b,rules/windows/process_creation/proc_creation_win_cmd_unusual_parent.yml,11,10,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,4f4eaa9f-5ad4-410c-a4be-bc6132b0175a,rules-threat-hunting/windows/process_creation/proc_creation_win_cmd_redirect.yml,98,18,80,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,502b42de-4306-40b4-9596-6f590c81f073,rules/windows/process_creation/proc_creation_win_susp_local_system_owner_account_discovery.yml,33,25,8,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,52d097e2-063e-4c9c-8fbb-855c8948d135,rules/windows/process_creation/proc_creation_win_wuauclt_no_cli_flags_execution.yml,20,0,20,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,536e2947-3729-478c-9903-745aaffe60d2,rules/windows/process_creation/proc_creation_win_powershell_invocation_specific.yml,43,5,38,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,5589ab4f-a767-433c-961d-c91f3f704db1,rules/windows/process_creation/proc_creation_win_hktl_relay_attacks_tools.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,56321594-9087-49d9-bf10-524fe8479452,rules/windows/process_creation/proc_creation_win_netsh_helper_dll_persistence.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,57c4bf16-227f-4394-8ec7-1b745ee061c3,rules/windows/process_creation/proc_creation_win_netsh_fw_disable.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d,rules/windows/process_creation/proc_creation_win_cmd_launched_with_hidden_start_flag.yml,12,3,9,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,5b768e71-86f2-4879-b448-81061cbae951,rules/windows/process_creation/proc_creation_win_net_user_default_accounts_manipulation.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,5b80a791-ad9b-4b75-bcc1-ad4e1e89c200,rules/windows/process_creation/proc_creation_win_bitsadmin_download_susp_extensions.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,5bb68627-3198-40ca-b458-49f973db8752,rules/windows/process_creation/proc_creation_win_rundll32_without_parameters.yml,13,1,12,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,60fc936d-2eb0-4543-8a13-911c750a1dfc,rules/windows/process_creation/proc_creation_win_at_interactive_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,62510e69-616b-4078-b371-847da438cc03,rules/windows/process_creation/proc_creation_win_net_view_share_and_sessions_enum.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,63332011-f057-496c-ad8d-d2b6afb27f96,rules-threat-hunting/windows/process_creation/proc_creation_win_tasklist_basic_execution.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,646ea171-dded-4578-8a4d-65e9822892e3,rules/windows/process_creation/proc_creation_win_rundll32_process_dump_via_comsvcs.yml,5,3,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,6c8fbee5-dee8-49bc-851d-c3142d02aa47,rules/windows/process_creation/proc_creation_win_sc_sdset_allow_service_changes.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,6d444368-6da1-43fe-b2fc-44202430480e,rules/windows/builtin/dns_server/win_dns_server_failed_dns_zone_transfer.yml,0,3,0,3,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,6f8b3439-a203-45dc-a88b-abf57ea15ccf,rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_powershell_obfuscation.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,73bba97f-a82d-42ce-b315-9182e76c57b1,rules/windows/process_creation/proc_creation_win_regedit_import_keys.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,782d6f3e-4c5d-4b8c-92a3-1d05fed72e63,rules/windows/process_creation/proc_creation_win_netsh_port_forwarding_3389.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,79f4ede3-402e-41c8-bc3e-ebbf5f162581,rules/windows/process_creation/proc_creation_win_hktl_empire_powershell_launch.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,7be5fb68-f9ef-476d-8b51-0256ebece19e,rules/windows/process_creation/proc_creation_win_hostname_execution.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,7cccd811-7ae9-4ebe-9afd-cb5c406b824b,rules/windows/process_creation/proc_creation_win_sysinternals_eula_accepted.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,85b0b087-eddf-4a2b-b033-d771fa2b9775,rules/windows/process_creation/proc_creation_win_powershell_download_iex.yml,22,2,20,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,85c312b7-f44d-4a51-a024-d671c40b49fc,rules/windows/process_creation/proc_creation_win_sc_disable_service.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,85ff530b-261d-48c6-a441-facaa2e81e48,rules/windows/process_creation/proc_creation_win_sc_create_service.yml,4,1,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,86085955-ea48-42a2-9dd3-85d4c36b167d,rules-threat-hunting/windows/process_creation/proc_creation_win_taskkill_execution.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,869b9ca7-9ea2-4a5a-8325-e80e62f75445,rules/windows/process_creation/proc_creation_win_mssql_susp_child_process.yml,70,1,69,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180,rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,89f75308-5b1b-4390-b2d8-d6b2340efaf8,rules/windows/process_creation/proc_creation_win_wbadmin_delete_backups.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,8bc64091-6875-4881-aaf9-7bd25b5dda08,rules/windows/process_creation/proc_creation_win_susp_ntds.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,8e0bb260-d4b2-4fff-bb8d-3f82118e6892,rules/windows/process_creation/proc_creation_win_cmd_redirection_susp_folder.yml,71,0,71,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,91edcfb1-2529-4ac2-9ecc-7617f895c7e4,rules/windows/process_creation/proc_creation_win_susp_weak_or_abused_passwords.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,92626ddd-662c-49e3-ac59-f6535f12d189,rules/windows/process_creation/proc_creation_win_schtasks_creation.yml,8,6,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,98767d61-b2e8-4d71-b661-e36783ee24c1,rules/windows/process_creation/proc_creation_win_powershell_decode_gzip.yml,30,3,27,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,98c5aeef-32d5-492f-b174-64a691896d25,rules/windows/process_creation/proc_creation_win_sc_sdset_modification.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,9b0b7ac3-6223-47aa-a3fd-e8f211e637db,rules/windows/process_creation/proc_creation_win_reg_service_imagepath_change.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,9bd04a79-dabe-4f1f-a5ff-92430265c96b,rules/windows/process_creation/proc_creation_win_susp_priv_escalation_via_named_pipe.yml,6,1,5,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,9cd55b6c-430a-4fa9-96f4-7cadf5229e9f,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_event_log_query.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a16980c2-0c56-4de0-9a79-17971979efdd,rules/windows/process_creation/proc_creation_win_cmd_no_space_execution.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a58353df-af43-4753-bad0-cd83ef35eef5,rules/windows/process_creation/proc_creation_win_ntdsutil_susp_usage.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a642964e-bead-4bed-8910-1bb4d63e3b4d,rules/windows/process_creation/proc_creation_win_hktl_mimikatz_command_line.yml,24,1,23,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a6a39bdb-935c-4f0a-ab77-35f4bbf44d33,rules/windows/process_creation/proc_creation_win_powershell_script_exec_from_temp_folder.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a70dcb37-3bee-453a-99df-d0c683151be6,rules/windows/process_creation/proc_creation_win_netsh_fw_set_rule.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,a7c3d773-caef-227e-a7e7-c2f13c622329,rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml,14,2,12,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,ab9e3b40-0c85-4ba1-aede-455d226fd124,rules/windows/process_creation/proc_creation_win_susp_redirect_local_admin_share.yml,10,6,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,acf2807c-805b-4042-aab9-f86b6ba9cb2b,rules-threat-hunting/windows/process_creation/proc_creation_win_csc_compilation.yml,27,0,27,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,ad720b90-25ad-43ff-9b5e-5c841facc8e5,rules/windows/process_creation/proc_creation_win_susp_add_user_local_admin_group.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,ae215552-081e-44c7-805f-be16f975c8a2,rules/windows/process_creation/proc_creation_win_registry_install_reg_debugger_backdoor.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,b2815d0d-7481-4bf0-9b6c-a4c48a94b349,rules/windows/process_creation/proc_creation_win_powershell_getprocess_lsass.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,b9d9cc83-380b-4ba3-8d8f-60c0e7e2930c,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd_patterns.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,bafd07c6-3ea5-454a-b4be-058fbb073de7,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_parent_execute_itself.yml,81,78,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,beaa66d6-aa1b-4e3c-80f5-e0145369bfaf,rules/windows/process_creation/proc_creation_win_susp_eventlog_content_recon.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c01f7bd6-0c1d-47aa-9c61-187b91273a16,rules-emerging-threats/2021/Exploits/SystemNightmare-Exploit/proc_creation_win_exploit_other_systemnightmare.yml,2,0,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c2c76b77-32be-4d1f-82c9-7e544bdfe0eb,rules/windows/process_creation/proc_creation_win_secedit_execution.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c30fb093-1109-4dc8-88a8-b30d11c95a5d,rules/windows/process_creation/proc_creation_win_whoami_output.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c3a99af4-35a9-4668-879e-c09aeb4f2bdf,rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml,18,6,12,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c75309a3-59f8-4a8d-9c2c-4c927ad50555,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_exfil_and_tunneling_tool_execution.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c86133ad-4725-4bd0-8170-210788e0a7ba,rules/windows/process_creation/proc_creation_win_powershell_webclient_casing.yml,3,0,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c8da0dfd-4ed0-4b68-962d-13c9c884384e,rules/windows/process_creation/proc_creation_win_lsass_process_clone.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,c947b146-0abc-4c87-9c64-b17e9d7274a2,rules/windows/process_creation/proc_creation_win_susp_shadow_copies_deletion.yml,3,2,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,ca2092a1-c273-4878-9b4b-0d60115bf5ea,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_cmd.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,cbe51394-cd93-4473-b555-edf0144952d9,rules/windows/builtin/dns_server/win_dns_server_susp_server_level_plugin_dll.yml,0,4,0,4,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,cc36992a-4671-4f21-a91d-6c2b72a2edf5,rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml,14,0,14,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,cd219ff3-fa99-45d4-8380-a7d15116c6dc,rules/windows/process_creation/proc_creation_win_net_user_add.yml,10,0,10,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,cea72823-df4d-4567-950c-0b579eaf0846,rules/windows/process_creation/proc_creation_win_wscript_cscript_mshta_dropper.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,d059842b-6b9d-4ed1-b5c3-5b89143c6ede,rules/windows/process_creation/proc_creation_win_bitsadmin_download.yml,4,3,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,d0d28567-4b9a-45e2-8bbc-fb1b66a1f7f6,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_abnormal_commandline_size.yml,26,4,22,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,d75d6b6b-adb9-48f7-824b-ac2e786efe1f,rules/windows/process_creation/proc_creation_win_powershell_frombase64string_archive.yml,30,3,27,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,d7bcd677-645d-4691-a8d4-7a5602b780d1,rules/windows/process_creation/proc_creation_win_powershell_cmdline_special_characters.yml,20,2,18,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,d95de845-b83c-4a9a-8a6a-4fc802ebf6c0,rules/windows/process_creation/proc_creation_win_net_groups_and_accounts_recon.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,dcaa3f04-70c3-427a-80b4-b870d73c94c4,rules/windows/process_creation/proc_creation_win_csc_susp_dynamic_compilation.yml,27,0,27,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,e32d4572-9826-4738-b651-95fa63747e8a,rules/windows/process_creation/proc_creation_win_powershell_frombase64string.yml,32,5,27,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,e4b6d2a7-d8a4-4f19-acbd-943c16d90647,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_susp_child_processes.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,e593cf51-88db-4ee1-b920-37e89012a3c9,rules/windows/process_creation/proc_creation_win_rundll32_susp_activity.yml,18,16,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,e6c54d94-498c-4562-a37c-b469d8e9a275,rules/windows/process_creation/proc_creation_win_powershell_susp_download_patterns.yml,20,0,20,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,efdd8dd5-cee8-4e59-9390-7d4d5e4dd6f6,rules/windows/process_creation/proc_creation_win_susp_progname.yml,15,2,13,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f117933c-980c-4f78-b384-e3d838111165,rules/windows/process_creation/proc_creation_win_net_use_mount_share.yml,3,1,2,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f1f3bf22-deb2-418d-8cce-e1a45e46a5bd,rules/windows/process_creation/proc_creation_win_mmc_mmc20_lateral_movement.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f2c64357-b1d2-41b7-849f-34d2682c0fad,rules/windows/process_creation/proc_creation_win_schtasks_susp_pattern.yml,2,1,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f4bbd493-b796-416e-bbf2-121235348529,rules/windows/process_creation/proc_creation_win_powershell_non_interactive_execution.yml,326,19,307,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f63b56ee-3f79-4b8a-97fb-5c48007e8573,rules/windows/process_creation/proc_creation_win_dnscmd_install_new_server_level_plugin_dll.yml,1,0,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f72aa3e8-49f9-4c7d-bd74-f8ab84ff9bbb,rules/windows/process_creation/proc_creation_win_tscon_rdp_redirect.yml,5,0,5,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,f956c7c1-0f60-4bc5-b7d7-b39ab3c08908,rules/windows/process_creation/proc_creation_win_pktmon_execution.yml,4,0,4,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,fb843269-508c-4b76-8b8d-88679db22ce7,rules/windows/process_creation/proc_creation_win_powershell_encode.yml,4,1,3,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,fdfcbd78-48f1-4a4b-90ac-d82241e368c5,rules/windows/process_creation/proc_creation_win_sysinternals_psexesvc.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference
+zircolite/native,ffa6861c-4461-4f59-8a41-578c39f3f23e,rules/windows/process_creation/proc_creation_win_susp_lsass_dmp_cli_keywords.yml,5,4,1,0,L1/L2,harness run of the same engine agrees with the reference

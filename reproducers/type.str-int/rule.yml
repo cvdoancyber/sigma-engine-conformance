@@ -1,0 +1,14 @@
+title: Conformance type.str-int
+id: 7c292bff-91f9-5528-95c8-bc74e1743047
+status: test
+description: type.str-int
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    EventID: '4688'
+  condition: selection
+level: high

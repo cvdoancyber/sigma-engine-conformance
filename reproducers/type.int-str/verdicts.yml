@@ -1,0 +1,11 @@
+case: type.int-str
+spec: 'R General: values are strings'
+expected: true
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

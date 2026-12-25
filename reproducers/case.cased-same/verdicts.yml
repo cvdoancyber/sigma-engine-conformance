@@ -1,0 +1,13 @@
+case: case.cased-same
+spec: M cased
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /1b6a590b-9b29-512b-a586-8db26d6441ff.yml: unsupported modifiers
+    - cased'

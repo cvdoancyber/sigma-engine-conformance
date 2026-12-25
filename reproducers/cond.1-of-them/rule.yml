@@ -1,0 +1,16 @@
+title: Conformance cond.1-of-them
+id: 90b7ea76-6400-5cbd-8693-bfca8968e38e
+status: test
+description: cond.1-of-them
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  sel_a:
+    Image: a
+  sel_b:
+    CommandLine: x
+  condition: 1 of them
+level: high

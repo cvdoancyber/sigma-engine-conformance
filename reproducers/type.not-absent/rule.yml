@@ -1,0 +1,14 @@
+title: Conformance type.not-absent
+id: 1fa959ff-c1c8-5c8b-8ffb-1c1f38fd4010
+status: test
+description: type.not-absent
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    ParentImage: a.exe
+  condition: not selection
+level: high

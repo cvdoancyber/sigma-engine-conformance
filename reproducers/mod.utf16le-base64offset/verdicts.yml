@@ -1,0 +1,13 @@
+case: mod.utf16le-base64offset
+spec: M utf16le + base64offset
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /2fc67407-e1a1-53a0-804c-023018cfbe27.yml: unsupported modifiers
+    - utf16le'

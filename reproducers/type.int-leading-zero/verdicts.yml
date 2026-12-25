@@ -1,0 +1,11 @@
+case: type.int-leading-zero
+spec: 'R General: values are strings, so ''04688'' is not ''4688'''
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: no-match
+  chainsaw: no-match
+  hayabusa: no-match
+errors: {}

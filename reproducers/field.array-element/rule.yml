@@ -1,0 +1,14 @@
+title: Conformance field.array-element
+id: 4ba12686-3fb5-557a-9eab-105a77e2c014
+status: test
+description: unnamed EventData items, e.g. Application Error 1000, parse to a list
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Data|contains: lsass.exe
+  condition: selection
+level: high

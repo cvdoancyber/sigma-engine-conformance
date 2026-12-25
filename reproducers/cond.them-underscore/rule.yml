@@ -1,0 +1,16 @@
+title: Conformance cond.them-underscore
+id: 65de9aa9-225d-5ec0-802c-05240cddaf09
+status: test
+description: cond.them-underscore
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  _hidden:
+    Image: a
+  sel:
+    CommandLine: x
+  condition: 1 of them
+level: high

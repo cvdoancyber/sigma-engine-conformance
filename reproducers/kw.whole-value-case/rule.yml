@@ -1,0 +1,14 @@
+title: Conformance kw.whole-value-case
+id: 441ea57b-c1e4-513f-a577-27074bea2709
+status: test
+description: kw.whole-value-case
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - mimikatz
+  condition: keywords
+level: high

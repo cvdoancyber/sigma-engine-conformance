@@ -1,0 +1,14 @@
+case: mod.re-m
+spec: M re sub-modifier m
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: error
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  sigma-rust: Unknown field modifier 'm' provided
+  chainsaw: '[!] /f1990660-32ba-5638-83d2-ef26526de4d3.yml: unsupported modifiers
+    - m'

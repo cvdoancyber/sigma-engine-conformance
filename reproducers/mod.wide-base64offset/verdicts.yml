@@ -1,0 +1,13 @@
+case: mod.wide-base64offset
+spec: M wide = utf16le
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /dd0ce9fe-b41c-5d0b-849c-de2c247f9fc0.yml: unsupported modifiers
+    - wide'

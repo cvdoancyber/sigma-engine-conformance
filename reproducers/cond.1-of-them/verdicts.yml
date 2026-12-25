@@ -1,0 +1,14 @@
+case: cond.1-of-them
+spec: 'R Condition: 1 of them'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: match
+  hayabusa: error
+errors:
+  hayabusa: '[WARN] Failed to parse rule file. (FilePath : 90b7ea76-6400-5cbd-8693-bfca8968e38e.yml)
+    [WARN] A condition parse error has occurred. Unknown error. Maybe it is because
+    there are multiple names of selection nodes.'

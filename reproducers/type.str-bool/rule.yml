@@ -1,0 +1,14 @@
+title: Conformance type.str-bool
+id: 93ef64d4-b587-54b1-9159-71735e553aa4
+status: test
+description: type.str-bool
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Initiated: 'true'
+  condition: selection
+level: high

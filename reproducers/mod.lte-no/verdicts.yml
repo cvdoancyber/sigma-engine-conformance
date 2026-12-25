@@ -1,0 +1,13 @@
+case: mod.lte-no
+spec: M lte
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: no-match
+errors:
+  chainsaw: '[!] /9e9ce574-9c33-5339-ba85-71e934f1f7d2.yml: unsupported modifiers
+    - lte'

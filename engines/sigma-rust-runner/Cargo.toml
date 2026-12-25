@@ -1,0 +1,13 @@
+[package]
+name = "sigma-rust-runner"
+version = "0.1.0"
+edition = "2021"
+description = "Batch runner for the sigma-rust library: rules x NDJSON events -> matches"
+license = "MIT"
+publish = false
+
+[dependencies]
+sigma-rust = "=0.7.0"
+
+[profile.release]
+codegen-units = 1

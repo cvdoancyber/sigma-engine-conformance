@@ -1,0 +1,13 @@
+case: kw.whole-value-case
+spec: R Keywords + R General (case-insensitive)
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /441ea57b-c1e4-513f-a577-27074bea2709.yml: keyless identifiers cannot
+    be converted'

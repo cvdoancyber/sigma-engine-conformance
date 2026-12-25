@@ -1,0 +1,14 @@
+title: Conformance case.non-ascii
+id: 7d75a064-de61-5a55-9c0f-74b09ec4f999
+status: test
+description: non-ASCII case folding
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|contains: ÄRGER
+  condition: selection
+level: high

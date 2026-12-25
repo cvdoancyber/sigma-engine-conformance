@@ -1,0 +1,13 @@
+case: case.cased-differs
+spec: 'M cased: values are applied case sensitively'
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: no-match
+errors:
+  chainsaw: '[!] /6281ee3c-2775-578a-8e45-e425a09edded.yml: unsupported modifiers
+    - cased'

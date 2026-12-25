@@ -1,0 +1,17 @@
+case: cond.them-underscore
+spec: 'R Condition: 1 of them leaves out identifiers starting with _'
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: error
+errors:
+  chainsaw: '[!] /65de9aa9-225d-5ec0-802c-05240cddaf09.yml: invalid value: condition,
+    failed to tokenise - an invalid character was encountered during tokenisation:
+    unsupported character ''_'''
+  hayabusa: '[WARN] Failed to parse rule file. (FilePath : 65de9aa9-225d-5ec0-802c-05240cddaf09.yml)
+    [WARN] A condition parse error has occurred. Unknown error. Maybe it is because
+    there are multiple names of selection nodes.'

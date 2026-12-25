@@ -1,0 +1,11 @@
+case: type.bool-str
+spec: 'R General: values are strings (a boolean is ''true'')'
+expected: true
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: match
+  hayabusa: match
+errors: {}

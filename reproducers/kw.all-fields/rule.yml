@@ -1,0 +1,16 @@
+title: Conformance kw.all-fields
+id: 8f744027-46f9-5e39-b4a5-70ce8ffba42a
+status: test
+description: kw.all-fields
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+    '|all':
+    - OabVirtualDirectory
+    - ' -ExternalUrl '
+  condition: keywords
+level: high

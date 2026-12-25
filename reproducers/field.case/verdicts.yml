@@ -1,0 +1,11 @@
+case: field.case
+spec: R Fields (field name case not specified)
+expected: null
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

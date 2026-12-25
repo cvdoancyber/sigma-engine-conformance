@@ -1,0 +1,411 @@
+{
+ "agreement": {
+  "alerts_departing": {
+   "chainsaw/harness": {
+    "L0": 134,
+    "L3": 506
+   },
+   "chainsaw/native": {
+    "L0": 151,
+    "L1/L2": 744,
+    "L3": 501
+   },
+   "hayabusa/harness": {
+    "L2": 746,
+    "L3": 44
+   },
+   "hayabusa/native": {
+    "L0": 593,
+    "L1-L3": 20,
+    "L1/L2": 600,
+    "L3": 44
+   },
+   "hayabusa/native-all": {
+    "L0": 593,
+    "L1-L3": 92,
+    "L1/L2": 600,
+    "L3": 44
+   },
+   "sigma-rust/harness": {
+    "L0": 35,
+    "L3": 622
+   },
+   "zircolite/harness": {
+    "L2": 746,
+    "L3": 4
+   },
+   "zircolite/native": {
+    "L1/L2": 1209
+   }
+  },
+  "alerts_union": 8891,
+  "contested": 17,
+  "engines": [
+   "chainsaw/harness",
+   "chainsaw/native",
+   "hayabusa/harness",
+   "hayabusa/native",
+   "hayabusa/native-all",
+   "pysigma/harness",
+   "rsigma/harness",
+   "sigma-rust/harness",
+   "zircolite/harness",
+   "zircolite/native"
+  ],
+  "jaccard": {
+   "chainsaw/harness": {
+    "chainsaw/harness": 1.0,
+    "chainsaw/native": 0.8896,
+    "hayabusa/harness": 0.8135,
+    "hayabusa/native": 0.7977,
+    "hayabusa/native-all": 0.7908,
+    "pysigma/harness": 0.9169,
+    "rsigma/harness": 0.9148,
+    "sigma-rust/harness": 0.8492,
+    "zircolite/harness": 0.8177,
+    "zircolite/native": 0.8498
+   },
+   "chainsaw/native": {
+    "chainsaw/harness": 0.8896,
+    "chainsaw/native": 1.0,
+    "hayabusa/harness": 0.739,
+    "hayabusa/native": 0.7746,
+    "hayabusa/native-all": 0.7677,
+    "pysigma/harness": 0.8191,
+    "rsigma/harness": 0.8177,
+    "sigma-rust/harness": 0.7624,
+    "zircolite/harness": 0.7428,
+    "zircolite/native": 0.8902
+   },
+   "hayabusa/harness": {
+    "chainsaw/harness": 0.8135,
+    "chainsaw/native": 0.739,
+    "hayabusa/harness": 1.0,
+    "hayabusa/native": 0.7992,
+    "hayabusa/native-all": 0.7922,
+    "pysigma/harness": 0.8959,
+    "rsigma/harness": 0.8981,
+    "sigma-rust/harness": 0.8286,
+    "zircolite/harness": 0.9932,
+    "zircolite/native": 0.7425
+   },
+   "hayabusa/native": {
+    "chainsaw/harness": 0.7977,
+    "chainsaw/native": 0.7746,
+    "hayabusa/harness": 0.7992,
+    "hayabusa/native": 1.0,
+    "hayabusa/native-all": 0.9897,
+    "pysigma/harness": 0.8459,
+    "rsigma/harness": 0.8466,
+    "sigma-rust/harness": 0.7869,
+    "zircolite/harness": 0.7934,
+    "zircolite/native": 0.74
+   },
+   "hayabusa/native-all": {
+    "chainsaw/harness": 0.7908,
+    "chainsaw/native": 0.7677,
+    "hayabusa/harness": 0.7922,
+    "hayabusa/native": 0.9897,
+    "hayabusa/native-all": 1.0,
+    "pysigma/harness": 0.8387,
+    "rsigma/harness": 0.8394,
+    "sigma-rust/harness": 0.7805,
+    "zircolite/harness": 0.7864,
+    "zircolite/native": 0.7335
+   },
+   "pysigma/harness": {
+    "chainsaw/harness": 0.9169,
+    "chainsaw/native": 0.8191,
+    "hayabusa/harness": 0.8959,
+    "hayabusa/native": 0.8459,
+    "hayabusa/native-all": 0.8387,
+    "pysigma/harness": 1.0,
+    "rsigma/harness": 0.9978,
+    "sigma-rust/harness": 0.9205,
+    "zircolite/harness": 0.9006,
+    "zircolite/native": 0.8412
+   },
+   "rsigma/harness": {
+    "chainsaw/harness": 0.9148,
+    "chainsaw/native": 0.8177,
+    "hayabusa/harness": 0.8981,
+    "hayabusa/native": 0.8466,
+    "hayabusa/native-all": 0.8394,
+    "pysigma/harness": 0.9978,
+    "rsigma/harness": 1.0,
+    "sigma-rust/harness": 0.9187,
+    "zircolite/harness": 0.9028,
+    "zircolite/native": 0.8434
+   },
+   "sigma-rust/harness": {
+    "chainsaw/harness": 0.8492,
+    "chainsaw/native": 0.7624,
+    "hayabusa/harness": 0.8286,
+    "hayabusa/native": 0.7869,
+    "hayabusa/native-all": 0.7805,
+    "pysigma/harness": 0.9205,
+    "rsigma/harness": 0.9187,
+    "sigma-rust/harness": 1.0,
+    "zircolite/harness": 0.8326,
+    "zircolite/native": 0.7732
+   },
+   "zircolite/harness": {
+    "chainsaw/harness": 0.8177,
+    "chainsaw/native": 0.7428,
+    "hayabusa/harness": 0.9932,
+    "hayabusa/native": 0.7934,
+    "hayabusa/native-all": 0.7864,
+    "pysigma/harness": 0.9006,
+    "rsigma/harness": 0.9028,
+    "sigma-rust/harness": 0.8326,
+    "zircolite/harness": 1.0,
+    "zircolite/native": 0.7463
+   },
+   "zircolite/native": {
+    "chainsaw/harness": 0.8498,
+    "chainsaw/native": 0.8902,
+    "hayabusa/harness": 0.7425,
+    "hayabusa/native": 0.74,
+    "hayabusa/native-all": 0.7335,
+    "pysigma/harness": 0.8412,
+    "rsigma/harness": 0.8434,
+    "sigma-rust/harness": 0.7732,
+    "zircolite/harness": 0.7463,
+    "zircolite/native": 1.0
+   }
+  },
+  "patterns": {
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness": 251,
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 5180,
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + zircolite/harness + zircolite/native": 35,
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 3,
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness": 22,
+   "chainsaw/harness + chainsaw/native + hayabusa/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 179,
+   "chainsaw/harness + chainsaw/native + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/native": 545,
+   "chainsaw/harness + chainsaw/native + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/native": 104,
+   "chainsaw/harness + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness": 383,
+   "chainsaw/harness + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 33,
+   "chainsaw/harness + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + zircolite/harness + zircolite/native": 2,
+   "chainsaw/harness + hayabusa/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness": 163,
+   "chainsaw/harness + hayabusa/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 59,
+   "chainsaw/harness + hayabusa/harness + pysigma/harness + rsigma/harness + zircolite/harness": 1,
+   "chainsaw/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/native": 8,
+   "chainsaw/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + zircolite/native": 20,
+   "chainsaw/harness + hayabusa/native + hayabusa/native-all + sigma-rust/harness": 3,
+   "chainsaw/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/native": 69,
+   "chainsaw/native + hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 10,
+   "chainsaw/native + hayabusa/harness + hayabusa/native + hayabusa/native-all + rsigma/harness + zircolite/harness + zircolite/native": 2,
+   "chainsaw/native + hayabusa/native + hayabusa/native-all": 24,
+   "chainsaw/native + hayabusa/native + hayabusa/native-all + zircolite/native": 3,
+   "chainsaw/native + zircolite/native": 4,
+   "hayabusa/harness + hayabusa/native + hayabusa/native-all": 44,
+   "hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness": 382,
+   "hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 112,
+   "hayabusa/harness + hayabusa/native + hayabusa/native-all + pysigma/harness + rsigma/harness + zircolite/harness + zircolite/native": 1,
+   "hayabusa/harness + hayabusa/native + hayabusa/native-all + rsigma/harness + zircolite/harness + zircolite/native": 9,
+   "hayabusa/harness + pysigma/harness + rsigma/harness + sigma-rust/harness + zircolite/harness + zircolite/native": 109,
+   "hayabusa/harness + pysigma/harness + rsigma/harness + zircolite/harness + zircolite/native": 23,
+   "hayabusa/harness + rsigma/harness + zircolite/harness + zircolite/native": 6,
+   "hayabusa/native + hayabusa/native-all": 451,
+   "hayabusa/native-all": 75,
+   "sigma-rust/harness": 572,
+   "zircolite/harness": 4
+  },
+  "per_engine": {
+   "chainsaw/harness": {
+    "alerts": 7060,
+    "contested": 0,
+    "extra": 3,
+    "in_reference": 7057,
+    "missed_reference": 637,
+    "recall": 0.9172,
+    "rules_firing": 495
+   },
+   "chainsaw/native": {
+    "alerts": 6362,
+    "contested": 2,
+    "extra": 31,
+    "in_reference": 6329,
+    "missed_reference": 1365,
+    "recall": 0.8226,
+    "rules_firing": 455
+   },
+   "hayabusa/harness": {
+    "alerts": 7009,
+    "contested": 17,
+    "extra": 44,
+    "in_reference": 6948,
+    "missed_reference": 746,
+    "recall": 0.903,
+    "rules_firing": 491
+   },
+   "hayabusa/native": {
+    "alerts": 7498,
+    "contested": 11,
+    "extra": 525,
+    "in_reference": 6962,
+    "missed_reference": 732,
+    "recall": 0.9049,
+    "rules_firing": 481
+   },
+   "hayabusa/native-all": {
+    "alerts": 7576,
+    "contested": 11,
+    "extra": 600,
+    "in_reference": 6965,
+    "missed_reference": 729,
+    "recall": 0.9053,
+    "rules_firing": 484
+   },
+   "pysigma/harness": {
+    "alerts": 7694,
+    "contested": 0,
+    "extra": 0,
+    "in_reference": 7694,
+    "missed_reference": 0,
+    "recall": 1.0,
+    "rules_firing": 510
+   },
+   "rsigma/harness": {
+    "alerts": 7711,
+    "contested": 17,
+    "extra": 0,
+    "in_reference": 7694,
+    "missed_reference": 0,
+    "recall": 1.0,
+    "rules_firing": 514
+   },
+   "sigma-rust/harness": {
+    "alerts": 8187,
+    "contested": 0,
+    "extra": 575,
+    "in_reference": 7612,
+    "missed_reference": 82,
+    "recall": 0.9893,
+    "rules_firing": 505
+   },
+   "zircolite/harness": {
+    "alerts": 6969,
+    "contested": 17,
+    "extra": 4,
+    "in_reference": 6948,
+    "missed_reference": 746,
+    "recall": 0.903,
+    "rules_firing": 493
+   },
+   "zircolite/native": {
+    "alerts": 6516,
+    "contested": 17,
+    "extra": 7,
+    "in_reference": 6492,
+    "missed_reference": 1202,
+    "recall": 0.8438,
+    "rules_firing": 473
+   }
+  },
+  "reference": 7694,
+  "reference_rules": 510,
+  "rules_departing": {
+   "chainsaw/harness": {
+    "L0": 7,
+    "L3": 18
+   },
+   "chainsaw/native": {
+    "L0": 8,
+    "L1/L2": 92,
+    "L3": 14
+   },
+   "hayabusa/harness": {
+    "L2": 24,
+    "L3": 2
+   },
+   "hayabusa/native": {
+    "L0": 43,
+    "L1-L3": 5,
+    "L1/L2": 48,
+    "L3": 2
+   },
+   "hayabusa/native-all": {
+    "L0": 43,
+    "L1-L3": 6,
+    "L1/L2": 49,
+    "L3": 2
+   },
+   "sigma-rust/harness": {
+    "L0": 4,
+    "L3": 20
+   },
+   "zircolite/harness": {
+    "L2": 24,
+    "L3": 3
+   },
+   "zircolite/native": {
+    "L1/L2": 116
+   }
+  }
+ },
+ "channels": {
+  "Application": 2755,
+  "DNS Server": 7,
+  "Key Management Service": 1,
+  "MSExchange Management": 4,
+  "Microsoft-Windows-Application-Experience/Program-Compatibility-Assistant": 4,
+  "Microsoft-Windows-Application-Experience/Program-Telemetry": 7,
+  "Microsoft-Windows-BitLocker/BitLocker Management": 32,
+  "Microsoft-Windows-Bits-Client/Operational": 1566,
+  "Microsoft-Windows-CAPI2/Operational": 3,
+  "Microsoft-Windows-DNSServer/Audit": 1,
+  "Microsoft-Windows-PowerShell/Operational": 1713,
+  "Microsoft-Windows-PrintService/Admin": 9,
+  "Microsoft-Windows-PrintService/Operational": 16,
+  "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational": 948,
+  "Microsoft-Windows-Sysmon/Operational": 3414,
+  "Microsoft-Windows-TerminalServices-Gateway/Operational": 16,
+  "Microsoft-Windows-TerminalServices-LocalSessionManager/Operational": 76,
+  "Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational": 239,
+  "Microsoft-Windows-WinINet-Config/ProxyConfigChanged": 10,
+  "Microsoft-Windows-WinRM/Operational": 7,
+  "Microsoft-Windows-Windows Defender/Operational": 476,
+  "Microsoft-Windows-Windows Firewall With Advanced Security/Firewall": 6,
+  "Microsoft-Windows-Winsock-WS2HELP/Operational": 2,
+  "None": 29525,
+  "OpenSSH/Operational": 20,
+  "Security": 26477,
+  "Setup": 32,
+  "System": 9299,
+  "Windows PowerShell": 544
+ },
+ "duplicates": 280,
+ "files": 597,
+ "loaded": {
+  "chainsaw/harness": null,
+  "chainsaw/native": 2834,
+  "hayabusa/harness": null,
+  "hayabusa/native": null,
+  "hayabusa/native-all": null,
+  "pysigma/harness": null,
+  "rsigma/harness": null,
+  "sigma-rust/harness": null,
+  "zircolite/harness": 2877,
+  "zircolite/native": 2877
+ },
+ "records": 77209,
+ "records_by_corpus": {
+  "Yamato-Security_hayabusa-sample-evtx": 47685,
+  "sbousseaden_EVTX-ATTACK-SAMPLES": 29524
+ },
+ "rule_errors": {
+  "chainsaw/harness": 45,
+  "chainsaw/native": 51,
+  "hayabusa/native": 192,
+  "hayabusa/native-all": 192,
+  "pysigma/harness": 2,
+  "sigma-rust/harness": 17,
+  "zircolite/harness": 2,
+  "zircolite/native": 2
+ },
+ "rules": 2879,
+ "skipped_engines": [
+  "rsigma/native"
+ ]
+}

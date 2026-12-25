@@ -1,0 +1,11 @@
+case: type.null-absent
+spec: 'R Special Field Values: their application depends on the target SIEM system'
+expected: null
+verdicts:
+  pysigma: match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

@@ -1,0 +1,13 @@
+case: mod.exists-yes
+spec: 'M exists: presence only, even if empty'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /73290f21-e390-5b6a-b49f-e7b64d48a35c.yml: unsupported modifiers
+    - exists'

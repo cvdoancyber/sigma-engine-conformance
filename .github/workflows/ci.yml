@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests
+      - run: python -m pytest -q
+
+  reproduce:
+    # Rebuild every engine from its pinned commit, run the three phases again and require the committed
+    # results, byte for byte (figures are redrawn but, being images, are not compared).
+    runs-on: ubuntu-24.04
+    needs: test
+    timeout-minutes: 240
+    env:
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Rust 1.97
+        run: rustup toolchain install 1.97.0 --profile minimal && rustup default 1.97.0
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            .cache/build
+          key: engines-${{ hashFiles('data/sources.lock', 'engines/sigma-rust-runner/Cargo.toml') }}
+      - run: scripts/fetch_data.sh
+      - run: scripts/build_engines.sh
+      - run: make phase-a phase-b phase-c
+      - run: make report
+      - name: Results are reproducible
+        run: git diff --stat --exit-code -- results reproducers README.md docs/RESULTS.md

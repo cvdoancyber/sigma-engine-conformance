@@ -1,0 +1,13 @@
+case: kw.whole-value
+spec: R Keywords search across an entire event
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /eeb02276-be25-5ab7-847c-1a5d6e109f28.yml: keyless identifiers cannot
+    be converted'

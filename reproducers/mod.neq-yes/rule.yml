@@ -1,0 +1,14 @@
+title: Conformance mod.neq-yes
+id: 0c1be239-0c02-553f-b332-9e8d599d4d7a
+status: test
+description: mod.neq-yes
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|neq: a.exe
+  condition: selection
+level: high

@@ -1,0 +1,14 @@
+title: Conformance mod.gt-int
+id: 610dcb06-a30b-54fe-8f28-7e5dc0337e3b
+status: test
+description: mod.gt-int
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationPort|gt: 1000
+  condition: selection
+level: high

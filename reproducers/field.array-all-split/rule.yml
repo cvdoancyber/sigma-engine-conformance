@@ -1,0 +1,16 @@
+title: Conformance field.array-all-split
+id: 6ff03cc5-31f6-54a4-b177-3be0ea496183
+status: test
+description: field.array-all-split
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Data|contains|all:
+    - lsass.exe
+    - WLDAP32.dll
+  condition: selection
+level: high

@@ -1,0 +1,14 @@
+title: Conformance mod.fieldref-eq
+id: 7e68be31-1a50-50ac-a643-419f96bbe75f
+status: test
+description: mod.fieldref-eq
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    TargetUserName|fieldref: SubjectUserName
+  condition: selection
+level: high

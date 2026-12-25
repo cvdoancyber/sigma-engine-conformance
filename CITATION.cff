@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "sigma-engine-conformance: N+1-version differential testing of Sigma rule engines"
+authors:
+  - name: cvdoancyber
+    email: cvdoan.cyber@gmail.com
+type: software
+license: MIT
+repository-code: "https://github.com/cvdoancyber/sigma-engine-conformance"
+date-released: "2026-12-25"
+version: "0.1.0"
+keywords:
+  - Sigma
+  - SIEM
+  - detection engineering
+  - differential testing
+  - conformance testing
+  - SOC

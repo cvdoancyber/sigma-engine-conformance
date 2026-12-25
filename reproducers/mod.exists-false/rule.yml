@@ -1,0 +1,14 @@
+title: Conformance mod.exists-false
+id: f79f8085-8415-5618-98f6-bcdeea017470
+status: test
+description: mod.exists-false
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    ParentImage|exists: false
+  condition: selection
+level: high

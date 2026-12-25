@@ -1,0 +1,13 @@
+case: mod.exists-false
+spec: M exists false
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /f79f8085-8415-5618-98f6-bcdeea017470.yml: unsupported modifiers
+    - exists'

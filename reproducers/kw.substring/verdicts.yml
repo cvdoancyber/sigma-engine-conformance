@@ -1,0 +1,14 @@
+case: kw.substring
+spec: 'R Keywords search: substring or whole value not stated (the spec''s '' -ExternalUrl
+  '' example implies substring)'
+expected: null
+verdicts:
+  pysigma: match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /a17d064a-094b-53b2-b21e-fbe06497019b.yml: keyless identifiers cannot
+    be converted'

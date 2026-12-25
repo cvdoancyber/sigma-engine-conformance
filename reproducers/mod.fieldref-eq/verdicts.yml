@@ -1,0 +1,13 @@
+case: mod.fieldref-eq
+spec: M fieldref
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /7e68be31-1a50-50ac-a643-419f96bbe75f.yml: unsupported modifiers
+    - fieldref'

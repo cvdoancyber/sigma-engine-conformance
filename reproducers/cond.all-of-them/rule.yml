@@ -1,0 +1,16 @@
+title: Conformance cond.all-of-them
+id: 1e2b2bc2-9104-562f-925b-cedbe2c77bbd
+status: test
+description: cond.all-of-them
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  sel_a:
+    Image: a
+  sel_b:
+    CommandLine: x
+  condition: all of them
+level: high

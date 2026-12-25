@@ -1,0 +1,14 @@
+title: Conformance mod.gt-str
+id: c88e8d42-38f7-5050-8ab8-6a22ca8a9d75
+status: test
+description: numeric comparison of a numeric string
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationPort|gt: 1000
+  condition: selection
+level: high

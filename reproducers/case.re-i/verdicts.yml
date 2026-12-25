@@ -1,0 +1,12 @@
+case: case.re-i
+spec: M re sub-modifier i
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: error
+  rsigma: match
+  zircolite: match
+  chainsaw: match
+  hayabusa: match
+errors:
+  sigma-rust: Unknown field modifier 'i' provided

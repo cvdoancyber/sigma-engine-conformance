@@ -1,0 +1,14 @@
+title: Conformance kw.absent
+id: a16b105c-2fe4-5de2-b7fc-155e06ed9758
+status: test
+description: kw.absent
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - mimikatz
+  condition: keywords
+level: high

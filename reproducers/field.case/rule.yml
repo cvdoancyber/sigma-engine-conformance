@@ -1,0 +1,14 @@
+title: Conformance field.case
+id: df12a872-3023-5bf1-a4d5-c2b51720a641
+status: test
+description: field.case
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    image: a.exe
+  condition: selection
+level: high

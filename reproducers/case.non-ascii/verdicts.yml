@@ -1,0 +1,11 @@
+case: case.non-ascii
+spec: R General (Unicode case folding not specified)
+expected: null
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: no-match
+  chainsaw: match
+  hayabusa: match
+errors: {}

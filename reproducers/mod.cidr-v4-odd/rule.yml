@@ -1,0 +1,14 @@
+title: Conformance mod.cidr-v4-odd
+id: 081fc344-afb4-576f-9b9a-895ccbbbb221
+status: test
+description: mod.cidr-v4-odd
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationIp|cidr: 172.16.0.0/12
+  condition: selection
+level: high

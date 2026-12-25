@@ -1,0 +1,16 @@
+title: Conformance kw.all-substring
+id: e8811777-c6b3-5ef3-85c1-cc70b28746f8
+status: test
+description: kw.all-substring
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+    '|all':
+    - OabVirtualDirectory
+    - ' -ExternalUrl '
+  condition: keywords
+level: high

@@ -1,0 +1,18 @@
+title: Conformance cond.precedence
+id: 3b6c2ae2-e1b8-5931-a81b-c8548b9c2839
+status: test
+description: cond.precedence
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  sel_a:
+    Image: a
+  sel_b:
+    Image: b
+  sel_c:
+    CommandLine: y
+  condition: sel_a or sel_b and sel_c
+level: high

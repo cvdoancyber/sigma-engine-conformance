@@ -1,0 +1,14 @@
+title: Conformance kw.substring
+id: a17d064a-094b-53b2-b21e-fbe06497019b
+status: test
+description: kw.substring
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - mimikatz
+  condition: keywords
+level: high

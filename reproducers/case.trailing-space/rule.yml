@@ -1,0 +1,15 @@
+title: Conformance case.trailing-space
+id: 39d56c7b-77fb-5934-be93-cf320949e63c
+status: test
+description: Windows writes LogonProcessName of event 4624 as 'NtLmSsp ' (trailing
+  space)
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    LogonProcessName: NtLmSsp
+  condition: selection
+level: high

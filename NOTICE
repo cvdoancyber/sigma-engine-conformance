@@ -1,0 +1,20 @@
+sigma-engine-conformance compares third-party detection engines. None of their code, rules or event logs is
+included in this repository: scripts/build_engines.sh and scripts/fetch_data.sh fetch them at the commits pinned
+in data/sources.lock. Result files name SigmaHQ rules by id and path, and EVTX samples by path and record
+number, without their content. The conformance cases in src/sigconf/suite.py and the rules and events under
+reproducers/ were written for this project and are released under this repository's MIT licence.
+
+Licences of what the scripts fetch:
+
+  SigmaHQ/sigma (rules)                 Detection Rule License (DRL) 1.1
+  SigmaHQ/sigma-specification           as stated in its LICENSE file
+  WithSecureLabs/chainsaw               GPL-3.0
+  Yamato-Security/hayabusa              Reciprocal Public License 1.5
+  Yamato-Security/hayabusa-rules        Detection Rule License (DRL) 1.1
+  Yamato-Security/sigma-to-hayabusa-converter  GPL-3.0
+  wagga40/Zircolite                     LGPL-3.0-or-later
+  pySigma, pySigma-backend-sqlite       LGPL-2.1
+  rsigma-cli (timescale/rsigma)         MIT
+  sigma-rust (jopohl/sigma-rust)        MIT OR Apache-2.0
+  sbousseaden/EVTX-ATTACK-SAMPLES       GPL-3.0
+  Yamato-Security/hayabusa-sample-evtx  no licence file at the pinned commit; used only as test input, not redistributed

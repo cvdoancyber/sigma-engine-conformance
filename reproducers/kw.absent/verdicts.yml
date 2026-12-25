@@ -1,0 +1,13 @@
+case: kw.absent
+spec: R Keywords search
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: no-match
+errors:
+  chainsaw: '[!] /a16b105c-2fe4-5de2-b7fc-155e06ed9758.yml: keyless identifiers cannot
+    be converted'

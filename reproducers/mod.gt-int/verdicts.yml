@@ -1,0 +1,13 @@
+case: mod.gt-int
+spec: M gt
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /610dcb06-a30b-54fe-8f28-7e5dc0337e3b.yml: unsupported modifiers
+    - gt'

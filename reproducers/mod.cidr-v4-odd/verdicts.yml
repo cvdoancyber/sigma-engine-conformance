@@ -1,0 +1,13 @@
+case: mod.cidr-v4-odd
+spec: M cidr (non-octet prefix)
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /081fc344-afb4-576f-9b9a-895ccbbbb221.yml: unsupported modifiers
+    - cidr'

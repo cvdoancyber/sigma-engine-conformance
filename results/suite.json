@@ -1,0 +1,173 @@
+{
+ "cases": 113,
+ "context_dependent": [
+  [
+   "type.int-leading-zero",
+   "zircolite",
+   "match",
+   "no-match"
+  ]
+ ],
+ "decided": 98,
+ "divergent": [
+  "case.trailing-space",
+  "case.non-ascii",
+  "case.cased-differs",
+  "case.cased-same",
+  "case.cased-contains",
+  "case.re-i",
+  "mod.utf16le-base64offset",
+  "mod.wide-base64offset",
+  "mod.re-s",
+  "mod.re-m",
+  "mod.cidr-v4-in",
+  "mod.cidr-v4-out",
+  "mod.cidr-v4-odd",
+  "mod.cidr-v6",
+  "mod.gt-int",
+  "mod.gt-str",
+  "mod.lte-no",
+  "mod.exists-yes",
+  "mod.exists-no",
+  "mod.exists-false",
+  "mod.fieldref-eq",
+  "mod.fieldref-ne",
+  "mod.neq-yes",
+  "mod.neq-no",
+  "type.int-str",
+  "type.str-int",
+  "type.int-leading-zero",
+  "type.bool-str",
+  "type.bool-bool",
+  "type.str-bool",
+  "type.null-absent",
+  "type.not-absent",
+  "kw.whole-value",
+  "kw.whole-value-case",
+  "kw.other-field",
+  "kw.list-or",
+  "kw.absent",
+  "kw.all-fields",
+  "kw.all-no",
+  "kw.wildcard",
+  "kw.substring",
+  "kw.all-substring",
+  "cond.precedence",
+  "cond.1-of-them",
+  "cond.all-of-them",
+  "cond.them-underscore",
+  "cond.of-wild-start",
+  "field.case",
+  "field.array-element",
+  "field.array-all-split"
+ ],
+ "errors": {
+  "chainsaw": {
+   "case.cased-contains": "[!] /f9b94549-d48f-56d3-90e8-4b22290dc975.yml: unsupported modifiers - cased",
+   "case.cased-differs": "[!] /6281ee3c-2775-578a-8e45-e425a09edded.yml: unsupported modifiers - cased",
+   "case.cased-same": "[!] /1b6a590b-9b29-512b-a586-8db26d6441ff.yml: unsupported modifiers - cased",
+   "cond.of-wild-start": "[!] /927daa04-9d23-5aba-b6b8-8e5cfc7f196a.yml: unsupported condition - of(*_b, 1)",
+   "cond.them-underscore": "[!] /65de9aa9-225d-5ec0-802c-05240cddaf09.yml: invalid value: condition, failed to tokenise - an invalid character was encountered during tokenisation: unsupported character '_'",
+   "kw.absent": "[!] /a16b105c-2fe4-5de2-b7fc-155e06ed9758.yml: keyless identifiers cannot be converted",
+   "kw.all-fields": "[!] /8f744027-46f9-5e39-b4a5-70ce8ffba42a.yml: keyless identifiers cannot be converted",
+   "kw.all-no": "[!] /f026a0b7-47b9-595a-8d7e-175e4f8d4d13.yml: keyless identifiers cannot be converted",
+   "kw.all-substring": "[!] /e8811777-c6b3-5ef3-85c1-cc70b28746f8.yml: keyless identifiers cannot be converted",
+   "kw.list-or": "[!] /4675a999-0e64-5e02-9063-e3ff515d9c64.yml: keyless identifiers cannot be converted",
+   "kw.other-field": "[!] /7f4f1e58-5203-53e9-a32f-c055194932c5.yml: keyless identifiers cannot be converted",
+   "kw.substring": "[!] /a17d064a-094b-53b2-b21e-fbe06497019b.yml: keyless identifiers cannot be converted",
+   "kw.whole-value": "[!] /eeb02276-be25-5ab7-847c-1a5d6e109f28.yml: keyless identifiers cannot be converted",
+   "kw.whole-value-case": "[!] /441ea57b-c1e4-513f-a577-27074bea2709.yml: keyless identifiers cannot be converted",
+   "kw.wildcard": "[!] /67ca85c7-6065-5629-be68-c15c9d03d303.yml: keyless identifiers cannot be converted",
+   "mod.cidr-v4-in": "[!] /56b4eb61-b015-513c-bbec-591863bb6b3e.yml: unsupported modifiers - cidr",
+   "mod.cidr-v4-odd": "[!] /081fc344-afb4-576f-9b9a-895ccbbbb221.yml: unsupported modifiers - cidr",
+   "mod.cidr-v4-out": "[!] /6b99a2c8-c9e0-5edc-8fec-ad937793f61a.yml: unsupported modifiers - cidr",
+   "mod.cidr-v6": "[!] /f08444e9-9cce-5e8c-bfa7-24930c09fdfc.yml: unsupported modifiers - cidr",
+   "mod.exists-false": "[!] /f79f8085-8415-5618-98f6-bcdeea017470.yml: unsupported modifiers - exists",
+   "mod.exists-no": "[!] /a2d89985-5943-5a64-98b4-90d12ad9fb3c.yml: unsupported modifiers - exists",
+   "mod.exists-yes": "[!] /73290f21-e390-5b6a-b49f-e7b64d48a35c.yml: unsupported modifiers - exists",
+   "mod.fieldref-eq": "[!] /7e68be31-1a50-50ac-a643-419f96bbe75f.yml: unsupported modifiers - fieldref",
+   "mod.fieldref-ne": "[!] /2e7bbdd6-e302-547a-9aae-2bb153cc880e.yml: unsupported modifiers - fieldref",
+   "mod.gt-int": "[!] /610dcb06-a30b-54fe-8f28-7e5dc0337e3b.yml: unsupported modifiers - gt",
+   "mod.gt-str": "[!] /c88e8d42-38f7-5050-8ab8-6a22ca8a9d75.yml: unsupported modifiers - gt",
+   "mod.lte-no": "[!] /9e9ce574-9c33-5339-ba85-71e934f1f7d2.yml: unsupported modifiers - lte",
+   "mod.neq-no": "[!] /faaf6acb-4349-5501-961e-e7d67a2d46c9.yml: unsupported modifiers - neq",
+   "mod.neq-yes": "[!] /0c1be239-0c02-553f-b332-9e8d599d4d7a.yml: unsupported modifiers - neq",
+   "mod.re-m": "[!] /f1990660-32ba-5638-83d2-ef26526de4d3.yml: unsupported modifiers - m",
+   "mod.re-s": "[!] /7702dfb8-54fc-583d-b1e9-47259e00780d.yml: unsupported modifiers - s",
+   "mod.utf16le-base64offset": "[!] /2fc67407-e1a1-53a0-804c-023018cfbe27.yml: unsupported modifiers - utf16le",
+   "mod.wide-base64offset": "[!] /dd0ce9fe-b41c-5d0b-849c-de2c247f9fc0.yml: unsupported modifiers - wide"
+  },
+  "hayabusa": {
+   "cond.1-of-them": "[WARN] Failed to parse rule file. (FilePath : 90b7ea76-6400-5cbd-8693-bfca8968e38e.yml) [WARN] A condition parse error has occurred. Unknown error. Maybe it is because there are multiple names of selection nodes.",
+   "cond.all-of-them": "[WARN] Failed to parse rule file. (FilePath : 1e2b2bc2-9104-562f-925b-cedbe2c77bbd.yml) [WARN] A condition parse error has occurred. Unknown error. Maybe it is because there are multiple names of selection nodes.",
+   "cond.of-wild-start": "[WARN] Failed to parse rule file. (FilePath : 927daa04-9d23-5aba-b6b8-8e5cfc7f196a.yml) [WARN] A condition parse error has occurred. An unusable character was found.",
+   "cond.them-underscore": "[WARN] Failed to parse rule file. (FilePath : 65de9aa9-225d-5ec0-802c-05240cddaf09.yml) [WARN] A condition parse error has occurred. Unknown error. Maybe it is because there are multiple names of selection nodes."
+  },
+  "pysigma": {
+   "mod.gt-str": "match error: TypeError"
+  },
+  "rsigma": {},
+  "sigma-rust": {
+   "case.re-i": "Unknown field modifier 'i' provided",
+   "mod.neq-no": "Unknown field modifier 'neq' provided",
+   "mod.neq-yes": "Unknown field modifier 'neq' provided",
+   "mod.re-m": "Unknown field modifier 'm' provided",
+   "mod.re-s": "Unknown field modifier 's' provided"
+  },
+  "zircolite": {}
+ },
+ "exposure": {
+  "rules_per_feature": {
+   "and/or without brackets": 2,
+   "boolean value": 4,
+   "field name with non-alphanumeric characters": 107,
+   "field that EVTX stores as a boolean": 50,
+   "keywords": 17,
+   "not": 750,
+   "number value": 402
+  },
+  "windows_rules": 2879
+ },
+ "score": {
+  "chainsaw": {
+   "error": 30,
+   "fail": 6,
+   "open:error": 3,
+   "open:match": 5,
+   "open:no-match": 7,
+   "pass": 62
+  },
+  "hayabusa": {
+   "error": 4,
+   "fail": 1,
+   "open:match": 11,
+   "open:no-match": 4,
+   "pass": 93
+  },
+  "pysigma": {
+   "fail": 2,
+   "open:error": 1,
+   "open:match": 9,
+   "open:no-match": 5,
+   "pass": 96
+  },
+  "rsigma": {
+   "fail": 1,
+   "open:match": 10,
+   "open:no-match": 5,
+   "pass": 97
+  },
+  "sigma-rust": {
+   "error": 5,
+   "fail": 4,
+   "open:match": 4,
+   "open:no-match": 11,
+   "pass": 89
+  },
+  "zircolite": {
+   "open:match": 10,
+   "open:no-match": 5,
+   "pass": 98
+  }
+ }
+}

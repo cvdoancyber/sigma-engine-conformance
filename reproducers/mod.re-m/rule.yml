@@ -1,0 +1,14 @@
+title: Conformance mod.re-m
+id: f1990660-32ba-5638-83d2-ef26526de4d3
+status: test
+description: mod.re-m
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|re|m: ^b$
+  condition: selection
+level: high

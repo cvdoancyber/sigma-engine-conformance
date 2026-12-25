@@ -1,0 +1,14 @@
+title: Conformance type.null-absent
+id: 2f91c270-7f99-5212-8829-76d9acf86c9d
+status: test
+description: type.null-absent
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    PasswordLastSet: null
+  condition: selection
+level: high

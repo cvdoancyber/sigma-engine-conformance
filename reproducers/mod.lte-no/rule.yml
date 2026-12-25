@@ -1,0 +1,14 @@
+title: Conformance mod.lte-no
+id: 9e9ce574-9c33-5339-ba85-71e934f1f7d2
+status: test
+description: mod.lte-no
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationPort|lte: 1000
+  condition: selection
+level: high

@@ -1,0 +1,13 @@
+case: kw.list-or
+spec: 'R Lists: strings linked with OR'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  chainsaw: '[!] /4675a999-0e64-5e02-9063-e3ff515d9c64.yml: keyless identifiers cannot
+    be converted'

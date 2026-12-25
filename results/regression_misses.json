@@ -1,0 +1,51 @@
+{
+ "chainsaw/harness": {
+  "L0: rejected by the engine": 5,
+  "L3: matching": 3,
+  "count: other match count": 2
+ },
+ "chainsaw/native": {
+  "L0: excluded by the mapping file": 1,
+  "L0: rejected by Chainsaw": 5,
+  "L2: field not in the mapping file": 5,
+  "L2: mapping points to a path absent from the event": 2,
+  "count: other match count": 2
+ },
+ "hayabusa/harness": {
+  "L2: the engine renames or remaps a JSON field": 1,
+  "count: other match count": 2
+ },
+ "hayabusa/native": {
+  "L0: disabled by Hayabusa's rule configuration": 2,
+  "L0: not converted": 30,
+  "L2/L3: converted for the sample's channel, still silent": 10,
+  "count: other match count": 2
+ },
+ "hayabusa/native-all": {
+  "L0: disabled by Hayabusa's rule configuration": 2,
+  "L0: not converted": 30,
+  "L2/L3: converted for the sample's channel, still silent": 10,
+  "count: other match count": 2
+ },
+ "pysigma/harness": {
+  "count: other match count": 2
+ },
+ "rsigma/harness": {
+  "count: other match count": 2
+ },
+ "rsigma/native": {
+  "L2: EVTX read as nested Event.System / Event.EventData": 473
+ },
+ "sigma-rust/harness": {
+  "L0: rejected by the engine": 5,
+  "L3: matching": 1,
+  "count: other match count": 2
+ },
+ "zircolite/harness": {
+  "L2: the engine renames or remaps a JSON field": 1,
+  "count: other match count": 2
+ },
+ "zircolite/native": {
+  "count: other match count": 2
+ }
+}

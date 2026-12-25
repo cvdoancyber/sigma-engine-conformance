@@ -1,0 +1,11 @@
+case: case.trailing-space
+spec: 'R String Wildcard: a value without wildcards is the whole value'
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

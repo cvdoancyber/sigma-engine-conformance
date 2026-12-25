@@ -1,0 +1,114 @@
+case,group,expected,spec,pysigma,sigma-rust,rsigma,zircolite,chainsaw,hayabusa
+case.eq-upper,case,true,R General: values are case-insensitive,match,match,match,match,match,match
+case.contains,case,true,R General,match,match,match,match,match,match
+case.startswith,case,true,R General,match,match,match,match,match,match
+case.endswith,case,true,R General,match,match,match,match,match,match
+case.trailing-space,case,false,R String Wildcard: a value without wildcards is the whole value,no-match,no-match,no-match,no-match,no-match,match
+case.non-ascii,case,,R General (Unicode case folding not specified),match,match,match,no-match,match,match
+case.cased-differs,case,false,M cased: values are applied case sensitively,no-match,no-match,no-match,no-match,error,no-match
+case.cased-same,case,true,M cased,match,match,match,match,error,match
+case.cased-contains,case,false,M cased,no-match,no-match,no-match,no-match,error,no-match
+case.re-default,case,false,R General: regular expressions are case-sensitive by default,no-match,no-match,no-match,no-match,no-match,no-match
+case.re-i,case,true,M re sub-modifier i,match,error,match,match,match,match
+wild.star-prefix,wildcard,true,R String Wildcard: * unbounded,match,match,match,match,match,match
+wild.star-empty,wildcard,true,R String Wildcard: * unbounded (zero length),match,match,match,match,match,match
+wild.qmark-one,wildcard,true,R String Wildcard: ? one mandatory character,match,match,match,match,match,match
+wild.qmark-zero,wildcard,false,R String Wildcard: ? mandatory,no-match,no-match,no-match,no-match,no-match,no-match
+wild.qmark-two,wildcard,false,R String Wildcard: ? one character,no-match,no-match,no-match,no-match,no-match,no-match
+wild.anchored,wildcard,false,"R String Wildcard: no wildcard, whole value",no-match,no-match,no-match,no-match,no-match,no-match
+wild.in-contains,wildcard,true,M contains + R String Wildcard,match,match,match,match,match,match
+wild.in-startswith,wildcard,true,M startswith + R String Wildcard,match,match,match,match,match,match
+wild.in-endswith,wildcard,true,M endswith + R String Wildcard,match,match,match,match,match,match
+wild.star-empty-value,wildcard,true,R String Wildcard: * unbounded (an empty value),match,match,match,match,match,match
+wild.star-absent,wildcard,,R String Wildcard (a lone * on an absent field not specified),no-match,no-match,no-match,no-match,no-match,no-match
+wild.newline,wildcard,,R String Wildcard (newlines not specified),match,match,match,match,match,match
+esc.star-literal,escape,true,R Escape: \* is a plain star,match,match,match,match,match,match
+esc.star-not-wild,escape,false,R Escape: \* is a plain star,no-match,no-match,no-match,no-match,no-match,no-match
+esc.qmark-literal,escape,true,R Escape: \? is a plain question mark,match,match,match,match,match,match
+esc.qmark-not-wild,escape,false,R Escape: \? is a plain question mark,no-match,no-match,no-match,no-match,no-match,no-match
+esc.bs-then-wild,escape,true,R Escape: \\* is a backslash followed by a wildcard,match,match,match,match,match,match
+esc.bs-and-star,escape,true,R Escape: \\\* is a backslash and a plain star,match,match,match,match,match,match
+esc.bs-and-star-not-wild,escape,false,R Escape: \\\* is a backslash and a plain star,no-match,no-match,no-match,no-match,no-match,no-match
+esc.four-bs,escape,true,R Escape: \\\\ is a plain double backslash,match,match,match,match,match,match
+esc.four-bs-not-one,escape,false,R Escape: \\\\ is a plain double backslash,no-match,no-match,no-match,no-match,no-match,no-match
+esc.single-bs,escape,true,R Escape: a plain backslash as \,match,match,match,match,match,match
+esc.double-bs-is-one,escape,true,R Escape: a plain backslash can be written \\,match,match,match,match,match,match
+esc.trailing-bs,escape,true,R Escape: a plain backslash as \,match,match,match,match,match,match
+esc.three-bs,escape,true,R Escape: three backslashes = double backslash,match,match,match,match,match,match
+mod.contains,modifier,true,M contains,match,match,match,match,match,match
+mod.startswith-no,modifier,false,M startswith,no-match,no-match,no-match,no-match,no-match,no-match
+mod.endswith-no,modifier,false,M endswith,no-match,no-match,no-match,no-match,no-match,no-match
+mod.all-yes,modifier,true,M all: list linked with AND,match,match,match,match,match,match
+mod.all-no,modifier,false,M all,no-match,no-match,no-match,no-match,no-match,no-match
+mod.list-or,modifier,true,R Lists: values linked with OR,match,match,match,match,match,match
+mod.windash-slash,modifier,true,M windash: - and / interchangeable,match,match,match,match,match,match
+mod.windash-endash,modifier,true,M windash: en dash,match,match,match,match,match,match
+mod.windash-emdash,modifier,true,M windash: em dash,match,match,match,match,match,match
+mod.windash-hbar,modifier,true,M windash: horizontal bar,match,match,match,match,match,match
+mod.base64-contains,modifier,true,M base64,match,match,match,match,match,match
+mod.base64offset,modifier,true,M base64offset,match,match,match,match,match,match
+mod.utf16le-base64offset,modifier,true,M utf16le + base64offset,match,match,match,match,error,match
+mod.wide-base64offset,modifier,true,M wide = utf16le,match,match,match,match,error,match
+mod.re-quant,modifier,true,"M re flavour: groups, alternation, classes, {n,m}",match,match,match,match,match,match
+mod.re-class-neg,modifier,true,M re flavour: negated class,match,match,match,match,match,match
+mod.startswith-list,modifier,true,M startswith + R Lists (OR),match,match,match,match,match,match
+mod.re-search,modifier,,M re (match anywhere vs whole value not specified),match,match,match,match,match,match
+mod.re-anchors,modifier,true,M re anchors,match,match,match,match,match,match
+mod.re-dot-newline,modifier,false,M re: . does not match newline without s,no-match,no-match,no-match,no-match,no-match,no-match
+mod.re-s,modifier,true,M re sub-modifier s,match,error,match,match,error,match
+mod.re-m,modifier,true,M re sub-modifier m,match,error,match,match,error,match
+mod.re-no-m,modifier,false,M re: ^ and $ are value anchors without m,no-match,no-match,no-match,no-match,no-match,no-match
+mod.cidr-v4-in,modifier,true,M cidr,match,match,match,match,error,match
+mod.cidr-v4-out,modifier,false,M cidr,no-match,no-match,no-match,no-match,error,no-match
+mod.cidr-v4-odd,modifier,true,M cidr (non-octet prefix),match,match,match,match,error,match
+mod.cidr-v6,modifier,true,M cidr: IPv6,match,match,match,match,error,match
+mod.gt-int,modifier,true,M gt,match,match,match,match,error,match
+mod.gt-str,modifier,,M numeric modifiers vs R General (values are strings): a numeric string,error,no-match,match,match,error,match
+mod.lte-no,modifier,false,M lte,no-match,no-match,no-match,no-match,error,no-match
+mod.exists-yes,modifier,true,"M exists: presence only, even if empty",match,match,match,match,error,match
+mod.exists-no,modifier,false,M exists,no-match,no-match,no-match,no-match,error,no-match
+mod.exists-false,modifier,true,M exists false,match,match,match,match,error,match
+mod.fieldref-eq,modifier,true,M fieldref,match,match,match,match,error,match
+mod.fieldref-ne,modifier,false,M fieldref,no-match,no-match,no-match,no-match,error,no-match
+mod.neq-yes,modifier,true,M neq,match,error,match,match,error,match
+mod.neq-no,modifier,false,M neq,no-match,error,no-match,no-match,error,no-match
+type.int-int,type,true,R General,match,match,match,match,match,match
+type.int-str,type,true,R General: values are strings,no-match,no-match,match,match,no-match,match
+type.str-int,type,true,R General: values are strings,match,match,match,match,no-match,match
+type.int-leading-zero,type,false,"R General: values are strings, so '04688' is not '4688'",no-match,no-match,match,no-match,no-match,no-match
+type.bool-str,type,true,R General: values are strings (a boolean is 'true'),no-match,no-match,match,match,match,match
+type.bool-bool,type,true,R General: values are strings (a boolean is 'true'),match,match,match,match,no-match,match
+type.str-bool,type,true,R General: values are strings (a boolean is 'true'),match,match,match,match,no-match,match
+type.empty-eq,type,,R Special Field Values: their application depends on the target SIEM system,match,match,match,match,match,match
+type.empty-not-x,type,,R Special Field Values: their application depends on the target SIEM system,no-match,no-match,no-match,no-match,no-match,no-match
+type.empty-absent,type,,R Special Field Values: their application depends on the target SIEM system,no-match,no-match,no-match,no-match,no-match,no-match
+type.null-absent,type,,R Special Field Values: their application depends on the target SIEM system,match,no-match,match,match,no-match,match
+type.null-present,type,,R Special Field Values: their application depends on the target SIEM system,no-match,no-match,no-match,no-match,no-match,no-match
+type.absent-field,type,false,R Maps: a field that is absent cannot equal a value,no-match,no-match,no-match,no-match,no-match,no-match
+type.not-absent,type,true,R Condition: not of a non-matching selection,match,match,match,match,no-match,match
+kw.whole-value,keyword,true,R Keywords search across an entire event,match,match,match,match,error,match
+kw.whole-value-case,keyword,true,R Keywords + R General (case-insensitive),match,match,match,match,error,match
+kw.other-field,keyword,true,R Keywords search across an entire event,match,match,match,match,error,match
+kw.list-or,keyword,true,R Lists: strings linked with OR,match,match,match,match,error,match
+kw.absent,keyword,false,R Keywords search,no-match,no-match,no-match,no-match,error,no-match
+kw.all-fields,keyword,true,R Keywords with |all (AND),match,no-match,match,match,error,match
+kw.all-no,keyword,false,R Keywords with |all (AND),no-match,no-match,no-match,no-match,error,no-match
+kw.wildcard,keyword,true,R Keywords + R String Wildcard,match,match,match,match,error,match
+kw.substring,keyword,,R Keywords search: substring or whole value not stated (the spec's ' -ExternalUrl ' example implies substring),match,no-match,match,match,error,match
+kw.all-substring,keyword,,R Keywords search: substring or whole value not stated (the spec's ' -ExternalUrl ' example implies substring),match,no-match,match,match,error,match
+cond.precedence,condition,true,R Condition: and binds tighter than or,match,match,match,match,no-match,match
+cond.not-precedence,condition,false,R Condition: not binds tightest,no-match,no-match,no-match,no-match,no-match,no-match
+cond.1-of-wild,condition,true,R Condition: 1 of with wildcard,match,match,match,match,match,match
+cond.all-of-wild,condition,true,R Condition: all of with wildcard,match,match,match,match,match,match
+cond.all-of-wild-no,condition,false,R Condition: all of,no-match,no-match,no-match,no-match,no-match,no-match
+cond.1-of-them,condition,true,R Condition: 1 of them,match,match,match,match,match,error
+cond.all-of-them,condition,false,R Condition: all of them,no-match,no-match,no-match,no-match,no-match,error
+cond.not-1-of,condition,true,R Condition: not 1 of,match,match,match,match,match,match
+cond.parens,condition,false,R Condition: parentheses,no-match,no-match,no-match,no-match,no-match,no-match
+cond.them-underscore,condition,false,R Condition: 1 of them leaves out identifiers starting with _,no-match,match,no-match,no-match,error,error
+cond.of-wild-start,condition,true,R Condition: pattern wildcards at arbitrary positions,match,match,match,match,error,error
+cond.map-and,condition,false,R Maps: fields linked with AND,no-match,no-match,no-match,no-match,no-match,no-match
+cond.list-of-maps,condition,true,R Lists: list of maps linked with OR,match,match,match,match,match,match
+field.case,field,,R Fields (field name case not specified),no-match,no-match,no-match,match,no-match,match
+field.array-element,field,,R Maps (a field holding a list of values not specified),match,no-match,match,match,match,match
+field.array-all-split,field,,R Maps + M all (a field holding a list of values not specified),match,no-match,match,match,no-match,match

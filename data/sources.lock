@@ -1,0 +1,15 @@
+# name                        url                                                        commit
+sigma                         https://github.com/SigmaHQ/sigma                           9860d0e7c7dff5cb1bc465b3fb4f0c9a781a1072
+sigma-specification           https://github.com/SigmaHQ/sigma-specification             ba9251aa834b11a70dbf80836b453dba99c5159e
+chainsaw                      https://github.com/WithSecureLabs/chainsaw                 49811823ba8319688072c2e314533b188c51a59c
+hayabusa                      https://github.com/Yamato-Security/hayabusa                0a67b7145c83d170022df040d3f7dc0308f83ce4
+hayabusa-rules                https://github.com/Yamato-Security/hayabusa-rules          259081afba55d11a2d121dc86116243a46781051
+sigma-to-hayabusa-converter   https://github.com/Yamato-Security/sigma-to-hayabusa-converter  d82422dec6543c2933fffe9af0533402b05a4133
+zircolite                     https://github.com/wagga40/Zircolite                       b5e15df09eb0e1eb9d812b36a11a8ecef97817e3
+evtx-attack-samples           https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES         4ceed2f4706daf601c212a8f91c113dd85349a2c
+hayabusa-sample-evtx          https://github.com/Yamato-Security/hayabusa-sample-evtx    0845333ecb4afcf64c55c6e10946383f168f308c
+# Packages (exact versions in data/requirements-engines.txt and engines/sigma-rust-runner/Cargo.toml):
+#   pySigma 2.5.0, pySigma-backend-sqlite 2.4.0, pysigma-pipeline-sysmon 3.1.0, pysigma-pipeline-windows 3.1.0,
+#   rsigma-cli 0.31.0 (PyPI wheel), evtx 0.18.0 (PyPI), sigma-rust 0.7.0 (crates.io).
+# Hayabusa is built with one dependency patched: ys-e01-parser@59fc3fb, Option::map_or_default(f) rewritten as
+#   map_or(Default::default(), f) so that rustc 1.97 builds it (scripts/build_engines.sh).

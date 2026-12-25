@@ -1,0 +1,15 @@
+title: Conformance kw.list-or
+id: 4675a999-0e64-5e02-9063-e3ff515d9c64
+status: test
+description: kw.list-or
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+  - event::clear
+  - event::drop
+  condition: keywords
+level: high

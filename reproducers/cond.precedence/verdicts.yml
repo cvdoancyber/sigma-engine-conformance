@@ -1,0 +1,11 @@
+case: cond.precedence
+spec: 'R Condition: and binds tighter than or'
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: match
+  rsigma: match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

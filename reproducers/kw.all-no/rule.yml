@@ -1,0 +1,16 @@
+title: Conformance kw.all-no
+id: f026a0b7-47b9-595a-8d7e-175e4f8d4d13
+status: test
+description: kw.all-no
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  keywords:
+    '|all':
+    - OabVirtualDirectory
+    - ' -ExternalUrl '
+  condition: keywords
+level: high

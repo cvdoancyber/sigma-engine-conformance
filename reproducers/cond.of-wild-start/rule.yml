@@ -1,0 +1,16 @@
+title: Conformance cond.of-wild-start
+id: 927daa04-9d23-5aba-b6b8-8e5cfc7f196a
+status: test
+description: cond.of-wild-start
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  sel_a:
+    Image: a
+  x_b:
+    CommandLine: x
+  condition: 1 of *_b
+level: high

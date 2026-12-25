@@ -1,0 +1,14 @@
+title: Conformance mod.cidr-v4-in
+id: 56b4eb61-b015-513c-bbec-591863bb6b3e
+status: test
+description: mod.cidr-v4-in
+author: sigma-engine-conformance
+date: '2026-12-25'
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    DestinationIp|cidr: 10.0.0.0/8
+  condition: selection
+level: high

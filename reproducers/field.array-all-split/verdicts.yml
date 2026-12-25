@@ -1,0 +1,11 @@
+case: field.array-all-split
+spec: R Maps + M all (a field holding a list of values not specified)
+expected: null
+verdicts:
+  pysigma: match
+  sigma-rust: no-match
+  rsigma: match
+  zircolite: match
+  chainsaw: no-match
+  hayabusa: match
+errors: {}

@@ -1,0 +1,14 @@
+case: mod.neq-yes
+spec: M neq
+expected: true
+verdicts:
+  pysigma: match
+  sigma-rust: error
+  rsigma: match
+  zircolite: match
+  chainsaw: error
+  hayabusa: match
+errors:
+  sigma-rust: Unknown field modifier 'neq' provided
+  chainsaw: '[!] /0c1be239-0c02-553f-b332-9e8d599d4d7a.yml: unsupported modifiers
+    - neq'

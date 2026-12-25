@@ -1,0 +1,13 @@
+case: mod.fieldref-ne
+spec: M fieldref
+expected: false
+verdicts:
+  pysigma: no-match
+  sigma-rust: no-match
+  rsigma: no-match
+  zircolite: no-match
+  chainsaw: error
+  hayabusa: no-match
+errors:
+  chainsaw: '[!] /2e7bbdd6-e302-547a-9aae-2bb153cc880e.yml: unsupported modifiers
+    - fieldref'
