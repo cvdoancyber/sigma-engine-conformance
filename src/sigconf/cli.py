@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -225,6 +226,10 @@ def main(argv=None) -> int:
     r.add_argument("--readme", default="README.md")
     r.set_defaults(func=_report)
     args = ap.parse_args(argv)
+    # Engines run in their own working directories, so every folder they are handed must be absolute.
+    for name in ("work", "out", "dump", "reproducers"):
+        if getattr(args, name, None):
+            setattr(args, name, os.path.abspath(getattr(args, name)))
     return args.func(args)
 
 

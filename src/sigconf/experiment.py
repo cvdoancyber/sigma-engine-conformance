@@ -255,7 +255,8 @@ def collect_evidence(roots: list[Path]) -> tuple[list[Path], list[tuple[str, str
 def phase_corpora(sigma_root: Path, paths: E.Paths, roots: list[Path], work: Path, log=print,
                   skip: tuple[str, ...] = ("rsigma/native",)) -> dict:
     idx, rules, staged, conv, thor = _prepare(sigma_root, paths, work)
-    common = Path(os.path.commonpath([str(Path(r).resolve()) for r in roots]))
+    roots = [Path(r).resolve() for r in roots]       # file names in the results are relative to these
+    common = Path(os.path.commonpath([str(r) for r in roots]))
     evidence, dups, sha = collect_evidence(roots)
     records = []
     for f in evidence:
